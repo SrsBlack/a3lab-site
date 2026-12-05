@@ -57,5 +57,5 @@ Target: **WCAG 2.1 AA**, with the additional commitments below carried as design
 - Color-blind safety: the cyan primary + amber accent pair must remain distinguishable across deuteranopia and protanopia. Verify with simulators when adding new color-coded UI states (success/error/warning).
 - Hit targets: 44×44px minimum for interactive elements on touch surfaces.
 - Body copy at clamp-scale that reaches at least 16px on mobile; never lock font-size below 14px on any surface.
-- Forms (audit, contact, automation-box) must announce errors via `aria-live`, not color alone. Labels always visible — placeholder is never the label.
+- Forms (audit, contact) must announce errors via `aria-live`, not color alone. Labels always visible — placeholder is never the label.
 - Iframes (Spline, embedded forms) must carry meaningful `title` attributes and degrade to a static fallback under reduced-motion or noscript.

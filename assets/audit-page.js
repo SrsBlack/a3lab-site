@@ -24,10 +24,10 @@
   ];
 
   const TYPE_RECS = [
-    { title: 'Proposal and SOW drafting', why: 'Drafts built from your real history, rates and past wins instead of a blank page.' },
-    { title: 'Order and inventory watchdog', why: 'Order-status answers, reorder alerts and refund patterns surfaced before they cost you.' },
-    { title: 'Product knowledge brain', why: 'Specs, decisions and customer context in one place your whole team can ask.' },
-    { title: 'Booking and follow-up automation', why: 'Enquiries answered, appointments booked and no-shows chased without anyone typing.' },
+    { title: 'Candidate and client recall', why: 'Ask the desk anything and get every touchpoint for a candidate or client, with receipts, in seconds.' },
+    { title: 'Precedent recall from your files', why: 'Ask for the closest past matter and get it, with citations to your own files.' },
+    { title: 'Tenant question answering', why: 'Routine tenant questions answered from your leases and SOPs, with a human approving before anything sends.' },
+    { title: 'Renewal package drafting', why: 'Renewal packages drafted from client history, covering prior terms, claims and comparisons.' },
     { title: 'Highest-volume workflow build', why: 'We map your single most repetitive task and automate that one first.' }
   ];
 
@@ -59,14 +59,15 @@
   function selfCheck() {
     // Hand-computed from the original logic.
     // A: [0,2,0,1,1] -> 30 + 24 + 10 + 10 + 11 = 85, Prime candidate;
-    //    recs: area[0] "Lead enrichment...", type[0] "Proposal and SOW drafting", "Pilot second brain".
+    //    recs: area[0] "Lead enrichment...", type[0] "Candidate and client recall", "Pilot second brain".
     const a = [0, 2, 0, 1, 1];
     console.assert(computeScore(a) === 85, 'A score', computeScore(a));
     console.assert(rating(85).label === 'Prime candidate', 'A label');
     const ra = computeRecs(a).map((r) => r.title);
     console.assert(ra[0] === 'Lead enrichment and outreach pipeline', 'A rec1', ra[0]);
-    console.assert(ra[1] === 'Proposal and SOW drafting', 'A rec2', ra[1]);
+    console.assert(ra[1] === 'Candidate and client recall', 'A rec2', ra[1]);
     console.assert(ra[2] === 'Pilot second brain', 'A rec3', ra[2]);
+    console.assert(TYPE_RECS.length === QUESTIONS[0].options.length, 'TYPE_RECS length', TYPE_RECS.length);
     // B: [4,0,4,0,0] -> 30 + 8 + 6 + 8 + 11 = 63, Start focused;
     //    recs: area[4] "Scheduled research and reporting", type[4] "Highest-volume workflow build".
     const b = [4, 0, 4, 0, 0];
