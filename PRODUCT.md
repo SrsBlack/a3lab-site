@@ -14,7 +14,7 @@ Their context when they land: 3 minutes between meetings, scanning on a laptop o
 
 ## Product Purpose
 
-A3 Lab is a done-for-you agentic AI automation studio. We design and ship custom AI workflows — lead enrichment pipelines, content engines, support bots, OpenClaw-based command layers — for teams that don't want to hire engineers or stitch together SaaS. We sell architecture-and-implementation engagements (Starter Build, Pro System) plus monthly retainers, not a product license.
+A3 Lab is an AI integration and training studio. We map where AI fits in a business, build it into the tools the team already runs (workflows, agents, a connected "second brain" memory), and teach the team to use it properly through workshops, hands-on training with every build, and ongoing coaching. We sell readiness reviews, implementation engagements (Pilot Brain, Operating Brain), workshops and monthly retainers, not a product license. OpenClaw and the Automation Box were dropped on 2026-12-04.
 
 Success for the website: the right visitor (a lean-team operator with a real automation need) leaves with three things — (1) a concrete sense of what we actually build, (2) belief that we run real systems rather than slideware, (3) a low-friction next step (free audit form, Calendly call, or contact). Wrong-fit visitors should self-deselect quickly.
 

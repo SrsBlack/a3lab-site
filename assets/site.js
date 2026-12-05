@@ -70,7 +70,7 @@
       fig.setAttribute('aria-labelledby', btn.id);
       svg.setAttribute('aria-label',
         'Seven ' + NAMES[key] + ' sources (' + PRESETS[key].map(([l, n]) => l + ' ' + n).join(', ') +
-        ') connect into one second brain, which feeds four outputs: Recall, Draft, Watch and Act. Act needs human approval.');
+        ') connect into one AI layer, which feeds four outputs: Recall, Draft, Watch and Act. Act needs human approval.');
       if (focus) btn.focus();
       play();
     };

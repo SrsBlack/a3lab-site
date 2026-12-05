@@ -19,7 +19,7 @@
     { title: 'Lead enrichment and outreach pipeline', why: 'New leads get researched, enriched and followed up within minutes of arriving, before a rep touches them.' },
     { title: 'AI content engine', why: 'Research, drafting and scheduling in your brand voice, running on autopilot across channels.' },
     { title: 'Support triage with human handoff', why: 'Routine tickets answered instantly; your team only sees the cases that need judgment, with context attached.' },
-    { title: 'OpenClaw operations agent', why: 'An always-on agent in your chat apps that files, schedules, emails and runs your recurring routines.' },
+    { title: 'Operations agent for recurring admin', why: 'An always-on agent that files, schedules, emails and runs your recurring routines, with you approving what it does.' },
     { title: 'Scheduled research and reporting', why: 'The recurring report assembles itself: fresh data, changes flagged, delivered ready to read.' }
   ];
 
@@ -52,7 +52,7 @@
     const first = AREA_RECS[a[2] || 0];
     let second = TYPE_RECS[a[0] || 0];
     if (second.title === first.title) second = TYPE_RECS[4];
-    const third = { title: 'Pilot second brain', why: 'Connect your top 3 sources and get ask-anything recall with sources: the foundation the rest builds on.' };
+    const third = { title: 'Pilot second brain', why: 'Connect your top 3 sources and get ask-anything recall with sources.' };
     return [first, second, third].map((r, i) => ({ n: '0' + (i + 1), title: r.title, why: r.why }));
   }
 
