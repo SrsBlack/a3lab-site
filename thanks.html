@@ -3,31 +3,91 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>A3 Lab — Got it.</title>
+<title>Got it | A3 Lab</title>
 <meta name="robots" content="noindex">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230a0b0f'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='system-ui' font-weight='800' font-size='18' fill='%232ee6a0'%3EA3%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231d1a16'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='system-ui' font-weight='800' font-size='18' fill='%23f0481e'%3EA3%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://api.fontshare.com">
-<link href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@800,700&f[]=satoshi@400,500&display=swap" rel="stylesheet">
-<style>
-  *{box-sizing:border-box;margin:0;padding:0}
-  html,body{height:100%}
-  body{background:#0a0b0f;color:#e4e6ec;font-family:'Satoshi',sans-serif;-webkit-font-smoothing:antialiased;display:flex;align-items:center;justify-content:center;text-align:center;padding:24px;overflow:hidden}
-  .glow{position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(40% 40% at 50% 42%, rgba(46,230,160,0.12), rgba(10,11,15,0) 70%)}
-  .wrap{position:relative;z-index:1;max-width:520px}
-  .dot{width:11px;height:11px;border-radius:50%;background:#2ee6a0;box-shadow:0 0 16px #2ee6a0;margin:0 auto 28px}
-  h1{font-family:'Cabinet Grotesk',sans-serif;font-weight:800;font-size:clamp(2.4rem,1.6rem+3vw,4rem);letter-spacing:-0.03em;line-height:1;margin-bottom:18px}
-  p{font-size:1.1rem;line-height:1.55;color:#8b8f9e;margin-bottom:32px}
-  a{display:inline-block;background:#2ee6a0;color:#0a0b0f;text-decoration:none;font-weight:700;font-size:16px;padding:14px 28px;border-radius:11px;transition:transform .18s,box-shadow .18s}
-  a:hover{transform:translateY(-1px);box-shadow:0 0 26px rgba(46,230,160,0.4)}
-</style>
+<link href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@800,700&amp;f[]=satoshi@400,500,700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/audit.css">
+<script src="assets/site.js" defer></script>
 </head>
 <body>
-<div class="glow"></div>
-<div class="wrap">
-  <div class="dot"></div>
-  <h1>Got it.</h1>
-  <p>Your message is in the brain. I'll reply within a day. — Priyanshu</p>
-  <a href="/">Back to home</a>
-</div>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="A3 Lab, home">A3&nbsp;LAB</a>
+    <nav class="nav-desk mono" aria-label="Main">
+      <a href="index.html#services">Services</a>
+      <a href="index.html#how">How it works</a>
+      <a href="index.html#capabilities">What it does</a>
+      <a href="index.html#pricing">Pricing</a>
+      <a href="index.html#faq">FAQ</a>
+    </nav>
+    <a class="btn" href="https://calendly.com/goyalpriyanshu1996/30min" target="_blank" rel="noopener">Book a call</a>
+    <details class="nav-mob">
+      <summary class="mono">Menu</summary>
+      <nav class="menu mono" aria-label="Main, mobile">
+        <a href="index.html#services">Services</a>
+        <a href="index.html#how">How it works</a>
+        <a href="index.html#capabilities">What it does</a>
+        <a href="index.html#pricing">Pricing</a>
+        <a href="index.html#faq">FAQ</a>
+      </nav>
+    </details>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="sec tight pg" id="top">
+  <div class="wrap">
+    <div class="margin mono"><span class="idx">§ 01</span><span class="nm">Received</span></div>
+    <div class="plain">
+      <h1>Got it.</h1>
+      <p class="lead">Your message is in the brain. I'll reply within a day.</p>
+      <p class="sign mono">Priyanshu</p>
+      <div class="actions"><a class="btn" href="index.html">Back to home</a></div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot">
+      <p>A second brain for your business, plus the agents to act on it. A Vancouver studio led by Priyanshu Goyal.</p>
+      <div class="fcols">
+        <nav aria-label="Services">
+          <span class="mono">Services</span>
+          <a href="services.html#lead-enrichment">Lead Enrichment</a>
+          <a href="services.html#ai-content-engines">AI Content Engines</a>
+          <a href="services.html#customer-support-bots">Support Bots</a>
+          <a href="services.html#openclaw-setup">OpenClaw Setup</a>
+        </nav>
+        <nav aria-label="Who it's for">
+          <span class="mono">Who it's for</span>
+          <a href="segments.html#recruiting">For Recruiting</a>
+          <a href="segments.html#legal">For Law &amp; Accounting</a>
+          <a href="segments.html#property">For Property Mgmt</a>
+          <a href="segments.html#insurance">For Insurance</a>
+          <a href="index.html#how">How it works</a>
+          <a href="index.html#pricing">Pricing</a>
+        </nav>
+        <nav aria-label="Talk to us">
+          <span class="mono">Talk to us</span>
+          <a href="https://calendly.com/goyalpriyanshu1996/30min" target="_blank" rel="noopener">Book a call</a>
+          <a href="audit.html">Free automation audit</a>
+          <a href="mailto:hello@a3lab.ca">hello@a3lab.ca</a>
+          <a href="privacy.html">Privacy</a>
+        </nav>
+      </div>
+    </div>
+    <div class="legal mono"><span>Agentic Automation Architects Lab</span><span>a3lab.ca · © 2026</span></div>
+    <span class="huge" aria-hidden="true">A3&nbsp;LAB</span>
+  </div>
+</footer>
 </body>
 </html>

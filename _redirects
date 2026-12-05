@@ -20,3 +20,11 @@
 /segments.html#consultants          /segments.html                      301
 /automation-box.html                /                                   301
 /automation-box                     /                                   301
+
+# Internal repo notes must not be served (forced: these files exist in the publish root)
+/CLAUDE.md      /404.html  404!
+/PRODUCT.md     /404.html  404!
+/DESIGN.md      /404.html  404!
+/DESIGN.json    /404.html  404!
+/README.md      /404.html  404!
+/scripts/*      /404.html  404!

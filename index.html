@@ -1,872 +1,420 @@
 <!DOCTYPE html>
-<html><head>
+<html lang="en">
+<head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>A3 Lab — A second brain for your business</title>
-<meta name="description" content="Every doc, message, call and decision across every team, wired into one connected memory anyone can ask — and that acts on the answer.">
+<title>A3 Lab: a second brain for your business</title>
+<meta name="description" content="Every doc, message, call and decision across every team, wired into one connected memory anyone can ask, and that acts on the answer.">
 <link rel="canonical" href="https://a3lab.ca/">
-<meta property="og:title" content="A3 Lab — A second brain for your business">
-<meta property="og:description" content="Every doc, message, call and decision across every team, wired into one connected memory anyone can ask — and that acts on the answer.">
+<meta property="og:title" content="A3 Lab: a second brain for your business">
+<meta property="og:description" content="Every doc, message, call and decision across every team, wired into one connected memory anyone can ask, and that acts on the answer.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://a3lab.ca/">
 <meta property="og:image" content="https://a3lab.ca/assets/og-card.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="A3 Lab — A second brain for your business">
-<meta name="twitter:description" content="Every doc, message, call and decision across every team, wired into one connected memory anyone can ask — and that acts on the answer.">
+<meta name="twitter:title" content="A3 Lab: a second brain for your business">
+<meta name="twitter:description" content="Every doc, message, call and decision across every team, wired into one connected memory anyone can ask, and that acts on the answer.">
 <meta name="twitter:image" content="https://a3lab.ca/assets/og-card.png">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"A3 Lab","url":"https://a3lab.ca","logo":"https://a3lab.ca/assets/og-card.png","email":"hello@a3lab.ca"}</script>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230a0b0f'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='system-ui' font-weight='800' font-size='18' fill='%232ee6a0'%3EA3%3C/text%3E%3C/svg%3E">
-<link rel="stylesheet" href="assets/scroll.css">
-<script src="assets/index.js"></script>
-</head>
-<body>
-<x-dc>
-<helmet>
-
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231d1a16'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='system-ui' font-weight='800' font-size='18' fill='%23f0481e'%3EA3%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://api.fontshare.com">
 <link href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@800,700&amp;f[]=satoshi@400,500,700&amp;display=swap" rel="stylesheet">
-<style>
-  *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth}
-  body{background:#0a0b0f;color:#e4e6ec;font-family:'Satoshi','Inter',sans-serif;-webkit-font-smoothing:antialiased}
-  ::selection{background:rgba(46,230,160,0.25);color:#fff}
-  @keyframes blinkc{0%,100%{opacity:1}50%{opacity:0}}
-  input[type=range]{-webkit-appearance:none;appearance:none;background:transparent;cursor:pointer}
-  input[type=range]::-webkit-slider-runnable-track{height:4px;border-radius:2px;background:#2a2d38}
-  input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:18px;height:18px;border-radius:50%;background:#2ee6a0;margin-top:-7px;box-shadow:0 0 12px rgba(46,230,160,0.55)}
-  input[type=range]::-moz-range-track{height:4px;border-radius:2px;background:#2a2d38}
-  input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;background:#2ee6a0;border:none;box-shadow:0 0 12px rgba(46,230,160,0.55)}
-  input[type=range]:focus-visible{outline:2px solid #2ee6a0;outline-offset:3px}
-  summary::-webkit-details-marker{display:none}
-  details[open] summary svg{transform:rotate(45deg)}
-  @media (prefers-reduced-motion: reduce){*{animation-duration:.001ms !important}}
-</style>
-</helmet>
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
 
-<div ref="{{ rootRef }}" style="position:relative;width:100%;background:#0a0b0f">
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="A3 Lab, home">A3&nbsp;LAB</a>
+    <nav class="nav-desk mono" aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#how">How it works</a>
+      <a href="#capabilities">What it does</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn" href="https://calendly.com/goyalpriyanshu1996/30min" target="_blank" rel="noopener">Book a call</a>
+    <details class="nav-mob">
+      <summary class="mono">Menu</summary>
+      <nav class="menu mono" aria-label="Main, mobile">
+        <a href="#services">Services</a>
+        <a href="#how">How it works</a>
+        <a href="#capabilities">What it does</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+    </details>
+  </div>
+</header>
 
-  <!-- NAV -->
-  <nav style="position:fixed;top:0;left:0;right:0;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:18px clamp(20px,4vw,48px);backdrop-filter:saturate(140%) blur(9px);background:rgba(10,11,15,0.66);border-bottom:1px solid rgba(42,45,56,0.55)">
-    <div style="display:flex;align-items:center;gap:10px">
-      <div style="width:26px;height:26px;border-radius:7px;background:linear-gradient(135deg,#2ee6a0,#14b37d);display:flex;align-items:center;justify-content:center;font-family:'Cabinet Grotesk',sans-serif;font-weight:800;font-size:14px;color:#06160f">A</div>
-      <span style="font-family:'Cabinet Grotesk',sans-serif;font-weight:800;font-size:18px;letter-spacing:-0.01em">A3&nbsp;LAB</span>
-    </div>
-    <div style="display:flex;align-items:center;gap:28px">
-      <div style="display:flex;align-items:center;gap:28px;font-size:14.5px;font-weight:500">
-        <a href="#services" style="color:#8b8f9e;text-decoration:none" style-hover="color:#2ee6a0">Services</a>
-        <a href="#how" style="color:#8b8f9e;text-decoration:none" style-hover="color:#2ee6a0">How it works</a>
-        <a href="#capabilities" style="color:#8b8f9e;text-decoration:none" style-hover="color:#2ee6a0">What it does</a>
-        <a href="#pricing" style="color:#8b8f9e;text-decoration:none" style-hover="color:#2ee6a0">Pricing</a>
-        <a href="#faq" style="color:#8b8f9e;text-decoration:none" style-hover="color:#2ee6a0">FAQ</a>
-      </div>
-      <a href="https://calendly.com/goyalpriyanshu1996/30min" target="_blank" rel="noopener" style="background:#2ee6a0;color:#0a0b0f;text-decoration:none;font-weight:700;font-size:14px;padding:9px 18px;border-radius:9px;white-space:nowrap;transition:transform .18s,box-shadow .18s" style-hover="transform:translateY(-1px);box-shadow:0 0 22px rgba(46,230,160,0.35)">Book a call</a>
-    </div>
-  </nav>
+<main id="main">
 
-  <!-- HERO: BRAIN MAP -->
-  <header style="position:relative;width:100%;height:100vh;min-height:640px;overflow:hidden;background:#0a0b0f">
-    <canvas ref="{{ graphRef }}" class="sa-hero-drift" style="position:absolute;inset:0;width:100%;height:100%;z-index:0"></canvas>
-    <div style="position:absolute;inset:0;z-index:1;pointer-events:none;background:radial-gradient(75% 100% at 12% 42%, rgba(10,11,15,0.92) 0%, rgba(10,11,15,0.55) 34%, rgba(10,11,15,0) 62%)"></div>
-    <div style="position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(0deg, rgba(10,11,15,0.85) 0%, rgba(10,11,15,0) 26%)"></div>
-    <div style="position:absolute;inset:0;z-index:2;pointer-events:none;background:radial-gradient(120% 120% at 50% 50%, rgba(0,0,0,0) 54%, rgba(0,0,0,0.55) 100%)"></div>
-    <div style="position:absolute;inset:0;z-index:2;pointer-events:none;opacity:0.04;mix-blend-mode:overlay;background-image:url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E&quot;)"></div>
-
-    <!-- WORK SELECTOR -->
-    <div style="position:absolute;top:84px;left:50%;transform:translateX(-50%);z-index:5;display:flex;align-items:center;gap:4px;background:rgba(17,19,24,0.72);border:1px solid #2a2d38;border-radius:11px;padding:4px;flex-wrap:wrap;justify-content:center;max-width:calc(100vw - 40px)">
-      <sc-for list="{{ workOptions }}" as="o" hint-placeholder-count="4">
-        <button data-work="{{ o.id }}" onclick="{{ onWork }}" style="appearance:none;border:none;cursor:pointer;font-family:Satoshi,sans-serif;font-size:13.5px;font-weight:600;white-space:nowrap;padding:8px 15px;border-radius:8px;transition:color .18s,background .18s">{{ o.label }}</button>
-      </sc-for>
-    </div>
-
-    <!-- TITLE -->
-    <div class="sa-hero-text" style="position:absolute;left:clamp(20px,4vw,56px);top:clamp(140px,21vh,196px);z-index:4;max-width:min(440px,calc(100vw - 40px));pointer-events:none">
-      <div style="display:inline-flex;align-items:center;gap:9px;padding:6px 13px;border:1px solid #2a2d38;border-radius:9999px;margin-bottom:20px;background:rgba(13,15,20,0.5)">
-        <span style="width:7px;height:7px;border-radius:50%;background:#2ee6a0;box-shadow:0 0 10px #2ee6a0"></span>
-        <span style="font-size:12px;font-weight:500;letter-spacing:0.04em;color:#8b8f9e;text-transform:uppercase">A second brain for your business</span>
-      </div>
-      <h1 style="font-family:'Cabinet Grotesk',sans-serif;font-weight:800;font-size:clamp(2rem,1.3rem+1.8vw,3.2rem);line-height:1.07;letter-spacing:-0.02em;margin-bottom:20px">Everything your company knows. One connected memory.</h1>
-      <p style="font-size:clamp(1rem,0.95rem+0.4vw,1.2rem);line-height:1.55;color:#8b8f9e;margin-bottom:26px">Every doc, message, call and decision across every team, wired into one brain anyone can ask, and that acts on the answer.</p>
-      <div style="display:flex;align-items:center;gap:16px;flex-wrap:wrap;pointer-events:auto">
-        <a href="#contact" style="background:#2ee6a0;color:#0a0b0f;text-decoration:none;font-weight:700;font-size:15.5px;padding:13px 26px;border-radius:11px;transition:transform .18s,box-shadow .18s" style-hover="transform:translateY(-1px);box-shadow:0 0 26px rgba(46,230,160,0.4)">Build my second brain</a>
-        <a href="#how" style="color:#e4e6ec;text-decoration:none;font-weight:500;font-size:15px;border-bottom:1px solid #2a2d38;padding-bottom:2px" style-hover="color:#2ee6a0;border-color:#2ee6a0">See how it works</a>
+<section class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-copy">
+      <p class="mono accent">A second brain for your business</p>
+      <h1>Everything your company knows. One connected memory.</h1>
+      <p class="lead">Every doc, message, call and decision across every team, wired into one brain anyone can ask, and that acts on the answer.</p>
+      <div class="actions">
+        <a class="btn" href="#contact">Build my second brain</a>
+        <a class="link" href="#how">See how it works</a>
       </div>
     </div>
-
-    <!-- LEGEND -->
-    <div style="position:absolute;left:clamp(20px,4vw,56px);bottom:54px;z-index:4;display:flex;flex-wrap:wrap;gap:7px 9px;max-width:min(560px,calc(100vw - 40px));pointer-events:none">
-      <sc-for list="{{ domains }}" as="d" hint-placeholder-count="8">
-        <span style="display:inline-flex;align-items:center;gap:6px;font-size:12px;color:#8b8f9e;background:rgba(17,19,24,0.55);border:1px solid #1f2230;border-radius:7px;padding:4px 9px"><span style="width:6px;height:6px;border-radius:50%;background:#2ee6a0;box-shadow:0 0 6px rgba(46,230,160,0.7)"></span>{{ d.label }}<span style="color:#5a5e6e">{{ d.count }}</span></span>
-      </sc-for>
+    <div class="hero-fig">
+      <div class="tabs" role="tablist" aria-label="Industry" hidden>
+        <button class="tab" role="tab" id="tab-recruiting" data-work="recruiting" aria-selected="true" aria-controls="fig-panel" tabindex="0" type="button">Recruiting</button>
+        <button class="tab" role="tab" id="tab-legal" data-work="legal" aria-selected="false" aria-controls="fig-panel" tabindex="-1" type="button">Law &amp; Accounting</button>
+        <button class="tab" role="tab" id="tab-property" data-work="property" aria-selected="false" aria-controls="fig-panel" tabindex="-1" type="button">Property Mgmt</button>
+        <button class="tab" role="tab" id="tab-insurance" data-work="insurance" aria-selected="false" aria-controls="fig-panel" tabindex="-1" type="button">Insurance</button>
+      </div>
+      <figure class="fig is-drawing" id="fig-panel" role="tabpanel" aria-labelledby="tab-recruiting">
+        <svg viewBox="0 0 400 450" role="img" aria-label="Seven Recruiting sources (Candidates 24, Clients 26, Placements 19, Pipeline 20, Email 15, ATS 12, Calls 11) connect into one second brain, which feeds four outputs: Recall, Draft, Watch and Act. Act needs human approval.">
+          <path class="curve" pathLength="1" d="M150 36C205 36 195 225 244 225"/>
+          <path class="curve" pathLength="1" d="M150 99C205 99 195 225 244 225"/>
+          <path class="curve" pathLength="1" d="M150 162C205 162 195 225 244 225"/>
+          <path class="curve" pathLength="1" d="M150 225C205 225 195 225 244 225"/>
+          <path class="curve" pathLength="1" d="M150 288C205 288 195 225 244 225"/>
+          <path class="curve" pathLength="1" d="M150 351C205 351 195 225 244 225"/>
+          <path class="curve" pathLength="1" d="M150 414C205 414 195 225 244 225"/>
+          <path class="curve" pathLength="1" d="M272 225C305 225 300 105 332 105"/>
+          <path class="curve" pathLength="1" d="M272 225C305 225 300 175 332 175"/>
+          <path class="curve" pathLength="1" d="M272 225C305 225 300 275 332 275"/>
+          <path class="curve" pathLength="1" d="M272 225C305 225 300 345 332 345"/>
+          <g class="srcs">
+            <rect class="sq" x="0" y="32" width="8" height="8"/><text class="l" x="18" y="36">Candidates</text><text class="n" x="142" y="36" text-anchor="end">24</text>
+            <rect class="sq" x="0" y="95" width="8" height="8"/><text class="l" x="18" y="99">Clients</text><text class="n" x="142" y="99" text-anchor="end">26</text>
+            <rect class="sq" x="0" y="158" width="8" height="8"/><text class="l" x="18" y="162">Placements</text><text class="n" x="142" y="162" text-anchor="end">19</text>
+            <rect class="sq" x="0" y="221" width="8" height="8"/><text class="l" x="18" y="225">Pipeline</text><text class="n" x="142" y="225" text-anchor="end">20</text>
+            <rect class="sq" x="0" y="284" width="8" height="8"/><text class="l" x="18" y="288">Email</text><text class="n" x="142" y="288" text-anchor="end">15</text>
+            <rect class="sq" x="0" y="347" width="8" height="8"/><text class="l" x="18" y="351">ATS</text><text class="n" x="142" y="351" text-anchor="end">12</text>
+            <rect class="sq" x="0" y="410" width="8" height="8"/><text class="l" x="18" y="414">Calls</text><text class="n" x="142" y="414" text-anchor="end">11</text>
+          </g>
+          <circle class="brain" cx="258" cy="225" r="14"/>
+          <text class="bl" x="258" y="268" text-anchor="middle">Second brain</text>
+          <text class="o" x="342" y="105">Recall</text>
+          <text class="o" x="342" y="175">Draft</text>
+          <text class="o" x="342" y="275">Watch</text>
+          <text class="o" x="342" y="345">Act</text>
+          <rect class="tag" x="260" y="362" width="140" height="24"/>
+          <text class="tagt" x="330" y="374" text-anchor="middle">human approves</text>
+        </svg>
+        <figcaption class="mono">Fig. 1: one connected memory, configured for <span id="fig-ind">Recruiting</span></figcaption>
+      </figure>
     </div>
+  </div>
+</section>
 
-    <!-- SCROLL CUE -->
-    <div style="position:absolute;left:50%;bottom:20px;transform:translateX(-50%);z-index:4;display:flex;flex-direction:column;align-items:center;gap:6px;font-size:11.5px;letter-spacing:0.08em;text-transform:uppercase;color:#5a5e6e;pointer-events:none">
-      <span>Scroll</span>
-      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#5a5e6e" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg>
+<section class="spec" aria-label="Spec">
+  <div class="wrap">
+    <ul>
+      <li><span class="mono">Pilot live in</span><span class="v">2 to 3 weeks</span></li>
+      <li><span class="mono">Sources</span><span class="v">Unlimited, always in sync (Operating Brain)</span></li>
+      <li><span class="mono">Human approval</span><span class="v">Agents draft and act, you approve</span></li>
+      <li><span class="mono">Pilot Brain from</span><span class="v">$4k one-time</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec" id="problem">
+  <div class="wrap">
+    <div class="margin mono"><span class="idx">§ 01</span><span class="nm">The memory problem</span></div>
+    <div>
+      <div class="sec-head"><h2>Your business already knows the answer. It just can't remember where.</h2></div>
+      <div class="problem">
+        <p class="big">Every decision, promise and lesson lives somewhere, a Slack thread, a Drive folder, a call nobody recorded, someone's head. None of it talks to each other. So the same questions get re-answered, the same mistakes get re-made, and when someone leaves, the knowledge walks out the door.</p>
+        <ol class="places">
+          <li><span class="mono">01</span>Gmail</li>
+          <li><span class="mono">02</span>Drive</li>
+          <li><span class="mono">03</span>Slack</li>
+          <li><span class="mono">04</span>your ATS</li>
+          <li><span class="mono">05</span>Case files</li>
+          <li><span class="mono">06</span>Leases</li>
+          <li><span class="mono">07</span>Policy PDFs</li>
+          <li><span class="mono">08</span>Spreadsheets</li>
+          <li><span class="mono">09</span>Someone's head</li>
+          <li class="one"><span class="mono">&rarr;</span>One memory</li>
+        </ol>
+      </div>
+      <p class="caption">Nine places your business keeps what it knows. One memory that holds it all.</p>
     </div>
-  </header>
+  </div>
+</section>
 
-  <!-- PROBLEM -->
-  <section data-reveal="" style="padding:clamp(70px,12vh,120px) clamp(20px,5vw,48px);border-top:1px solid #1f2230;background:#0a0b0f">
-    <div style="max-width:1180px;margin:0 auto">
-      <div style="max-width:660px;margin-bottom:60px">
-        <p style="font-size:13px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#2ee6a0;margin-bottom:16px">The memory problem</p>
-        <h2 style="font-family:'Cabinet Grotesk',sans-serif;font-weight:800;font-size:clamp(1.9rem,1.2rem+2.2vw,3.2rem);line-height:1.08;letter-spacing:-0.02em;margin-bottom:20px">Your business already knows the answer. It just can't remember where.</h2>
-        <p style="font-size:clamp(1.05rem,1rem+0.4vw,1.25rem);line-height:1.6;color:#8b8f9e">Every decision, promise and lesson lives somewhere, a Slack thread, a Drive folder, a call nobody recorded, someone's head. None of it talks to each other. So the same questions get re-answered, the same mistakes get re-made, and when someone leaves, the knowledge walks out the door.</p>
-      </div>
-      <div id="sa-converge" style="position:relative; min-height:180px; display:flex; align-items:center; justify-content:center;">
-        <span class="sa-chip" style="position:absolute; --sa-x:-420px; --sa-y:-60px; --sa-i:0">Gmail</span>
-        <span class="sa-chip" style="position:absolute; --sa-x:-320px; --sa-y:40px; --sa-i:1">Drive</span>
-        <span class="sa-chip" style="position:absolute; --sa-x:-180px; --sa-y:-80px; --sa-i:2">Slack</span>
-        <span class="sa-chip" style="position:absolute; --sa-x:-80px; --sa-y:60px; --sa-i:3">your ATS</span>
-        <span class="sa-chip" style="position:absolute; --sa-x:0px; --sa-y:-40px; --sa-i:4">Case files</span>
-        <span class="sa-chip" style="position:absolute; --sa-x:80px; --sa-y:70px; --sa-i:5">Leases</span>
-        <span class="sa-chip" style="position:absolute; --sa-x:180px; --sa-y:-70px; --sa-i:6">Policy PDFs</span>
-        <span class="sa-chip" style="position:absolute; --sa-x:320px; --sa-y:50px; --sa-i:7">Spreadsheets</span>
-        <span class="sa-chip" style="position:absolute; --sa-x:420px; --sa-y:-50px; --sa-i:8">Someone's head</span>
-        <span class="sa-core" style="position:absolute;"></span>
-      </div>
-      <p class="sa-converge-caption">Nine places your business keeps what it knows. One memory that holds it all.</p>
+<section class="sec tight" id="how">
+  <div class="wrap">
+    <div class="margin mono"><span class="idx">§ 02</span><span class="nm">How the brain works</span></div>
+    <div>
+      <div class="sec-head"><h2>Four moves, from scattered to second nature.</h2></div>
+      <ol class="cells moves">
+        <li><span class="num">01</span><h3>Ingest</h3><p>We connect your sources, Drive, Notion, Slack, Gmail, your CRM, call transcripts, into one private store. Read-only, encrypted, yours.</p></li>
+        <li><span class="num">02</span><h3>Connect</h3><p>The brain maps how everything relates, which decision led to which outcome, who owns what, what's current versus stale. Not a search box, a model of how your business thinks.</p></li>
+        <li><span class="num">03</span><h3>Recall</h3><p>Anyone asks in plain language and gets an answer with its sources attached, every time. No more "ask Sarah", no more digging through three years of threads.</p></li>
+        <li><span class="num">04</span><h3>Act <span class="mono tagbox">human approves</span></h3><p>Once it knows everything, it does the work: drafts the SOW, updates the CRM, writes the follow-up, flags the risk. You stay in the loop, it just stops being slow.</p></li>
+      </ol>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- HOW IT WORKS -->
-  <section id="how" data-reveal="" style="padding:clamp(70px,12vh,120px) clamp(20px,5vw,48px);border-top:1px solid #1f2230;background:#0c0d12">
-    <div style="max-width:1180px;margin:0 auto">
-      <div style="max-width:640px;margin-bottom:58px">
-        <p style="font-size:13px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#2ee6a0;margin-bottom:16px">How the brain works</p>
-        <h2 style="font-family:'Cabinet Grotesk',sans-serif;font-weight:800;font-size:clamp(1.9rem,1.2rem+2.2vw,3.2rem);line-height:1.08;letter-spacing:-0.02em">Four moves, from scattered to second nature.</h2>
+<section class="sec" id="capabilities">
+  <div class="wrap">
+    <div class="margin mono"><span class="idx">§ 03</span><span class="nm">What it does</span></div>
+    <div>
+      <div class="sec-head">
+        <h2>A memory that recalls, and agents that act on it.</h2>
+        <p class="sub">What it does once it knows everything.</p>
       </div>
-      <div style="display:flex;flex-direction:column;gap:14px;max-width:880px">
-        <div style="display:grid;grid-template-columns:64px 1fr;gap:24px;align-items:start;padding:26px 28px;background:#111318;border:1px solid #2a2d38;border-radius:14px;transition:border-color .18s,box-shadow .18s" style-hover="border-color:#2ee6a0;box-shadow:0 0 24px rgba(46,230,160,0.12)">
-          <span style="font-family:'Cabinet Grotesk',sans-serif;font-weight:800;font-size:22px;color:#2ee6a0">01</span>
-          <div><h3 style="font-family:'Cabinet Grotesk',sans-serif;font-weight:700;font-size:21px;margin-bottom:8px">Ingest</h3><p style="font-size:16px;line-height:1.55;color:#8b8f9e">We connect your sources, Drive, Notion, Slack, Gmail, your CRM, call transcripts, into one private store. Read-only, encrypted, yours.</p></div>
-        </div>
-        <div style="display:grid;grid-template-columns:64px 1fr;gap:24px;align-items:start;padding:26px 28px;background:#111318;border:1px solid #2a2d38;border-radius:14px;transition:border-color .18s,box-shadow .18s" style-hover="border-color:#2ee6a0;box-shadow:0 0 24px rgba(46,230,160,0.12)">
-          <span style="font-family:'Cabinet Grotesk',sans-serif;font-weight:800;font-size:22px;color:#2ee6a0">02</span>
-          <div><h3 style="font-family:'Cabinet Grotesk',sans-serif;font-weight:700;font-size:21px;margin-bottom:8px">Connect</h3><p style="font-size:16px;line-height:1.55;color:#8b8f9e">The brain maps how everything relates, which decision led to which outcome, who owns what, what's current versus stale. Not a search box, a model of how your business thinks.</p></div>
-        </div>
-        <div style="display:grid;grid-template-columns:64px 1fr;gap:24px;align-items:start;padding:26px 28px;background:#111318;border:1px solid #2a2d38;border-radius:14px;transition:border-color .18s,box-shadow .18s" style-hover="border-color:#2ee6a0;box-shadow:0 0 24px rgba(46,230,160,0.12)">
-          <span style="font-family:'Cabinet Grotesk',sans-serif;font-weight:800;font-size:22px;color:#2ee6a0">03</span>
-          <div><h3 style="font-family:'Cabinet Grotesk',sans-serif;font-weight:700;font-size:21px;margin-bottom:8px">Recall</h3><p style="font-size:16px;line-height:1.55;color:#8b8f9e">Anyone asks in plain language and gets an answer with its sources attached, every time. No more "ask Sarah", no more digging through three years of threads.</p></div>
-        </div>
-        <div style="display:grid;grid-template-columns:64px 1fr;gap:24px;align-items:start;padding:26px 28px;background:#111318;border:1px solid #f59e0b;border-radius:14px;transition:box-shadow .18s" style-hover="box-shadow:0 0 24px rgba(245,158,11,0.14)">
-          <span style="font-family:'Cabinet Grotesk',sans-serif;font-weight:800;font-size:22px;color:#f59e0b">04</span>
-          <div><h3 style="font-family:'Cabinet Grotesk',sans-serif;font-weight:700;font-size:21px;margin-bottom:8px">Act <span style="font-size:12px;font-weight:500;color:#f59e0b;border:1px solid #f59e0b;border-radius:6px;padding:2px 8px;margin-left:8px;vertical-align:middle">human approves</span></h3><p style="font-size:16px;line-height:1.55;color:#8b8f9e">Once it knows everything, it does the work: drafts the SOW, updates the CRM, writes the follow-up, flags the risk. You stay in the loop, it just stops being slow.</p></div>
-        </div>
+      <div class="cells caps">
+        <div><h3>Instant institutional memory</h3><p>Ask anything about a client, project or decision and get the answer with receipts. Onboard new hires in days, not months.</p></div>
+        <div><h3>Drafts that already know the context</h3><p>Proposals, SOWs, follow-ups and reports, written against your real history, pricing and tone. You edit, not start from blank.</p></div>
+        <div><h3>Watches for what you'd miss</h3><p>Surfaces the renewal you forgot, the promise you made, the pattern behind your churn, before it costs you.</p></div>
+        <div><span class="mono">Done with you</span><h3>AI agents, built into your business</h3><p>We design and deploy agents that live inside your tools and run real workflows, triage, outreach, reporting, onboarding, on top of the brain that knows your context. You approve; they do the rest.</p></div>
       </div>
-    </div>
-  </section>
-
-  <!-- CAPABILITIES -->
-  <section id="capabilities" data-reveal="" style="padding:clamp(70px,12vh,120px) clamp(20px,5vw,48px);border-top:1px solid #1f2230;background:#0a0b0f">
-    <div style="max-width:1180px;margin:0 auto">
-      <div style="max-width:640px;margin-bottom:56px">
-        <p style="font-size:13px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#2ee6a0;margin-bottom:16px">What it does once it knows everything</p>
-        <h2 style="font-family:'Cabinet Grotesk',sans-serif;font-weight:800;font-size:clamp(1.9rem,1.2rem+2.2vw,3.2rem);line-height:1.08;letter-spacing:-0.02em">A memory that recalls, and agents that act on it.</h2>
-      </div>
-      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px">
-        <div style="padding:32px;background:#111318;border:1px solid #2a2d38;border-radius:16px">
-          <h3 style="font-family:'Cabinet Grotesk',sans-serif;font-weight:700;font-size:21px;margin-bottom:10px">Instant institutional memory</h3>
-          <p style="font-size:15.5px;line-height:1.55;color:#8b8f9e">Ask anything about a client, project or decision and get the answer with receipts. Onboard new hires in days, not months.</p>
-        </div>
-        <div style="padding:32px;background:#111318;border:1px solid #2a2d38;border-radius:16px">
-          <h3 style="font-family:'Cabinet Grotesk',sans-serif;font-weight:700;font-size:21px;margin-bottom:10px">Drafts that already know the context</h3>
-          <p style="font-size:15.5px;line-height:1.55;color:#8b8f9e">Proposals, SOWs, follow-ups and reports, written against your real history, pricing and tone. You edit, not start from blank.</p>
-        </div>
-        <div style="padding:32px;background:#111318;border:1px solid #2a2d38;border-radius:16px">
-          <h3 style="font-family:'Cabinet Grotesk',sans-serif;font-weight:700;font-size:21px;margin-bottom:10px">Watches for what you'd miss</h3>
-          <p style="font-size:15.5px;line-height:1.55;color:#8b8f9e">Surfaces the renewal you forgot, the promise you made, the pattern behind your churn, before it costs you.</p>
-        </div>
-        <div style="padding:32px;background:#111318;border:1px solid #2a2d38;border-radius:16px">
-          <div style="display:inline-flex;align-items:center;gap:7px;margin-bottom:12px"><span style="width:7px;height:7px;border-radius:50%;background:#f59e0b;box-shadow:0 0 8px rgba(245,158,11,0.7)"></span><span style="font-size:11.5px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;color:#f59e0b">Done with you</span></div>
-          <h3 style="font-family:'Cabinet Grotesk',sans-serif;font-weight:700;font-size:21px;margin-bottom:10px">AI agents, built into your business</h3>
-          <p style="font-size:15.5px;line-height:1.55;color:#8b8f9e">We design and deploy agents that live inside your tools and run real workflows, triage, outreach, reporting, onboarding, on top of the brain that knows your context. You approve; they do the rest.</p>
-        </div>
-        <div style="grid-column:1/-1;padding:32px;background:linear-gradient(120deg,#111318,#0b1611);border:1px solid #2a2d38;border-radius:16px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px">
-          <div style="max-width:560px">
-            <h3 style="font-family:'Cabinet Grotesk',sans-serif;font-weight:700;font-size:22px;margin-bottom:10px">It runs on the tools you already pay for.</h3>
-            <p style="font-size:15.5px;line-height:1.55;color:#8b8f9e">No rip-and-replace. The brain plugs into your existing stack and the leading AI models, so it gets smarter as they do.</p>
-          </div>
-          <div style="display:flex;flex-wrap:wrap;gap:9px;max-width:420px">
-            <sc-for list="{{ tools }}" as="t" hint-placeholder-count="8">
-              <span style="font-size:13px;font-weight:500;color:#cdd0da;background:#181a21;border:1px solid #2a2d38;border-radius:8px;padding:8px 13px">{{ t }}</span>
-            </sc-for>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- SERVICES -->
-  <section id="services" data-reveal="" style="padding:clamp(70px,12vh,120px) clamp(20px,5vw,48px);border-top:1px solid #1f2230;background:#0c0d12">
-    <div style="max-width:1180px;margin:0 auto">
-      <div style="max-width:660px;margin-bottom:56px">
-        <p style="font-size:13px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#2ee6a0;margin-bottom:16px">What we build</p>
-        <h2 style="font-family:'Cabinet Grotesk',sans-serif;font-weight:800;font-size:clamp(1.9rem,1.2rem+2.2vw,3.2rem);line-height:1.08;letter-spacing:-0.02em;margin-bottom:18px">Done-for-you automations, shipped in days.</h2>
-        <p style="font-size:clamp(1.05rem,1rem+0.4vw,1.2rem);line-height:1.6;color:#8b8f9e">The second brain is the memory. These are the workflows we build on top of it, each scoped to your stack and live in days, not months.</p>
-      </div>
-      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px">
-        <div style="padding:30px;background:#111318;border:1px solid #2a2d38;border-radius:16px;display:flex;flex-direction:column;transition:border-color .18s,box-shadow .18s" style-hover="border-color:#2ee6a0;box-shadow:0 0 24px rgba(46,230,160,0.1)">
-          <h3 style="font-family:'Cabinet Grotesk',sans-serif;font-weight:700;font-size:20px;margin-bottom:10px">Lead Enrichment Pipelines</h3>
-          <p style="font-size:15px;line-height:1.55;color:#8b8f9e;flex:1">Research prospects, enrich CRM data with AI-gathered insights, and deliver qualified lead profiles straight to your inbox or Sheets, automatically.</p>
-          <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:18px"><span style="font-size:12px;font-weight:500;color:#8b8f9e;background:#181a21;border:1px solid #2a2d38;border-radius:7px;padding:5px 10px">Perplexity + Zapier</span><a href="services.html#lead-enrichment" style="font-size:13.5px;font-weight:600;color:#2ee6a0;text-decoration:none">Learn more →</a></div>
-        </div>
-        <div style="padding:30px;background:#111318;border:1px solid #2a2d38;border-radius:16px;display:flex;flex-direction:column;transition:border-color .18s,box-shadow .18s" style-hover="border-color:#2ee6a0;box-shadow:0 0 24px rgba(46,230,160,0.1)">
-          <h3 style="font-family:'Cabinet Grotesk',sans-serif;font-weight:700;font-size:20px;margin-bottom:10px">AI Content Engines</h3>
-          <p style="font-size:15px;line-height:1.55;color:#8b8f9e;flex:1">Multi-step pipelines that research topics, draft in your brand voice, format, and schedule across channels, all on autopilot.</p>
-          <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:18px"><span style="font-size:12px;font-weight:500;color:#8b8f9e;background:#181a21;border:1px solid #2a2d38;border-radius:7px;padding:5px 10px">Claude + Zapier</span><a href="services.html#ai-content-engines" style="font-size:13.5px;font-weight:600;color:#2ee6a0;text-decoration:none">Learn more →</a></div>
-        </div>
-        <div style="padding:30px;background:#111318;border:1px solid #2a2d38;border-radius:16px;display:flex;flex-direction:column;transition:border-color .18s,box-shadow .18s" style-hover="border-color:#2ee6a0;box-shadow:0 0 24px rgba(46,230,160,0.1)">
-          <h3 style="font-family:'Cabinet Grotesk',sans-serif;font-weight:700;font-size:20px;margin-bottom:10px">Customer Support Bots</h3>
-          <p style="font-size:15px;line-height:1.55;color:#8b8f9e;flex:1">AI agents that handle inquiries, route tickets, and draft responses, escalating to a human with full context only when it matters.</p>
-          <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:18px"><span style="font-size:12px;font-weight:500;color:#8b8f9e;background:#181a21;border:1px solid #2a2d38;border-radius:7px;padding:5px 10px">Claude + Zapier</span><a href="services.html#customer-support-bots" style="font-size:13.5px;font-weight:600;color:#2ee6a0;text-decoration:none">Learn more →</a></div>
-        </div>
-        <div style="padding:30px;background:#111318;border:1px solid #2a2d38;border-radius:16px;display:flex;flex-direction:column;transition:border-color .18s,box-shadow .18s" style-hover="border-color:#2ee6a0;box-shadow:0 0 24px rgba(46,230,160,0.1)">
-          <h3 style="font-family:'Cabinet Grotesk',sans-serif;font-weight:700;font-size:20px;margin-bottom:10px">Website &amp; App Automation</h3>
-          <p style="font-size:15px;line-height:1.55;color:#8b8f9e;flex:1">Connect your site and apps to the brain, auto-updating content, syncing data, and triggering actions across your tools without manual work.</p>
-          <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:18px"><span style="font-size:12px;font-weight:500;color:#8b8f9e;background:#181a21;border:1px solid #2a2d38;border-radius:7px;padding:5px 10px">Custom build</span><a href="services.html#website-automation" style="font-size:13.5px;font-weight:600;color:#2ee6a0;text-decoration:none">Learn more →</a></div>
-        </div>
-        <div style="padding:30px;background:#111318;border:1px solid #2a2d38;border-radius:16px;display:flex;flex-direction:column;transition:border-color .18s,box-shadow .18s" style-hover="border-color:#2ee6a0;box-shadow:0 0 24px rgba(46,230,160,0.1)">
-          <h3 style="font-family:'Cabinet Grotesk',sans-serif;font-weight:700;font-size:20px;margin-bottom:10px">OpenClaw Setup</h3>
-          <p style="font-size:15px;line-height:1.55;color:#8b8f9e;flex:1">A private, always-on AI agent that runs on your own machine and actually takes actions. We design and install it for your workflows.</p>
-          <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:18px"><span style="font-size:12px;font-weight:500;color:#8b8f9e;background:#181a21;border:1px solid #2a2d38;border-radius:7px;padding:5px 10px">Self-hosted</span><a href="services.html#openclaw-setup" style="font-size:13.5px;font-weight:600;color:#2ee6a0;text-decoration:none">Learn more →</a></div>
-        </div>
-        <div style="padding:30px;background:linear-gradient(135deg,#0f1813,#0b1611);border:1px solid #2ee6a0;border-radius:16px;display:flex;flex-direction:column;justify-content:center">
-          <h3 style="font-family:'Cabinet Grotesk',sans-serif;font-weight:700;font-size:20px;margin-bottom:10px">Not sure where to start?</h3>
-          <p style="font-size:15px;line-height:1.55;color:#8b8f9e;margin-bottom:18px">We map your workflows on a free call and point you at the highest-ROI automation first.</p>
-          <a href="audit.html" style="align-self:flex-start;background:#2ee6a0;color:#0a0b0f;text-decoration:none;font-weight:700;font-size:14px;padding:11px 20px;border-radius:9px;transition:transform .18s,box-shadow .18s" style-hover="transform:translateY(-1px);box-shadow:0 0 22px rgba(46,230,160,0.35)">Get a free automation audit</a>
-        </div>
+      <div class="tools">
+        <h3>It runs on the tools you already pay for.</h3>
+        <p class="sub">No rip-and-replace. The brain plugs into your existing stack and the leading AI models, so it gets smarter as they do.</p>
+        <p class="mono runs">Runs on: Claude · OpenAI · Notion · Slack · Google Drive · Gmail · HubSpot · Zapier · n8n · Stripe</p>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- OPENCLAW -->
-  <section id="openclaw" data-reveal="" style="padding:clamp(70px,12vh,120px) clamp(20px,5vw,48px);border-top:1px solid #1f2230;background:#0a0b0f">
-    <div style="max-width:1180px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:48px;align-items:center">
+<section class="sec tight" id="services">
+  <div class="wrap">
+    <div class="margin mono"><span class="idx">§ 04</span><span class="nm">What we build</span></div>
+    <div>
+      <div class="sec-head">
+        <h2>Done-for-you automations, shipped in days.</h2>
+        <p class="sub">The second brain is the memory. These are the workflows we build on top of it, each scoped to your stack and live in days, not months.</p>
+      </div>
+      <ul class="rows">
+        <li><a class="row" href="services.html#lead-enrichment"><span class="mono">01</span><div><h3>Lead Enrichment Pipelines</h3><p>Research prospects, enrich CRM data with AI-gathered insights, and deliver qualified lead profiles straight to your inbox or Sheets, automatically.</p></div><span class="mono stk">Perplexity + Zapier</span><span class="go" aria-hidden="true">&rarr;</span></a></li>
+        <li><a class="row" href="services.html#ai-content-engines"><span class="mono">02</span><div><h3>AI Content Engines</h3><p>Multi-step pipelines that research topics, draft in your brand voice, format, and schedule across channels, all on autopilot.</p></div><span class="mono stk">Claude + Zapier</span><span class="go" aria-hidden="true">&rarr;</span></a></li>
+        <li><a class="row" href="services.html#customer-support-bots"><span class="mono">03</span><div><h3>Customer Support Bots</h3><p>AI agents that handle inquiries, route tickets, and draft responses, escalating to a human with full context only when it matters.</p></div><span class="mono stk">Claude + Zapier</span><span class="go" aria-hidden="true">&rarr;</span></a></li>
+        <li><a class="row" href="services.html#website-automation"><span class="mono">04</span><div><h3>Website &amp; App Automation</h3><p>Connect your site and apps to the brain, auto-updating content, syncing data, and triggering actions across your tools without manual work.</p></div><span class="mono stk">Custom build</span><span class="go" aria-hidden="true">&rarr;</span></a></li>
+        <li><a class="row" href="services.html#openclaw-setup"><span class="mono">05</span><div><h3>OpenClaw Setup</h3><p>A private, always-on AI agent that runs on your own machine and actually takes actions. We design and install it for your workflows.</p></div><span class="mono stk">Self-hosted</span><span class="go" aria-hidden="true">&rarr;</span></a></li>
+        <li><a class="row" href="audit.html"><span class="mono">06</span><div><h3>Not sure where to start?</h3><p>We map your workflows on a free call and point you at the highest-ROI automation first.</p></div><span class="mono stk">Free automation audit</span><span class="go" aria-hidden="true">&rarr;</span></a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="openclaw">
+  <div class="wrap">
+    <div class="margin mono"><span class="idx">§ 05</span><span class="nm">OpenClaw integration</span></div>
+    <div class="two">
       <div>
-        <p style="font-size:13px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#2ee6a0;margin-bottom:16px">OpenClaw integration</p>
-        <h2 style="font-family:'Cabinet Grotesk',sans-serif;font-weight:800;font-size:clamp(1.8rem,1.2rem+2vw,2.9rem);line-height:1.1;letter-spacing:-0.02em;margin-bottom:18px">An AI agent with hands, that runs on your own machine.</h2>
-        <p style="font-size:16.5px;line-height:1.6;color:#8b8f9e;margin-bottom:18px">OpenClaw is an open-source AI assistant that runs on your computer or server, not someone else's cloud. You message it from WhatsApp, Slack or Telegram, and it actually does the work: opens tabs, sends emails, organizes files, fills forms, runs commands.</p>
-        <p style="font-size:16.5px;line-height:1.6;color:#8b8f9e">We design and install your OpenClaw strategy end to end, so your data stays exactly where you put it.</p>
+        <h2>An AI agent with hands, that runs on your own machine.</h2>
+        <p class="lead">OpenClaw is an open-source AI assistant that runs on your computer or server, not someone else's cloud. You message it from WhatsApp, Slack or Telegram, and it actually does the work: opens tabs, sends emails, organizes files, fills forms, runs commands.</p>
+        <p class="sub">We design and install your OpenClaw strategy end to end, so your data stays exactly where you put it.</p>
+        <ul class="points">
+          <li><h3>Does things, not just says things</h3><p>Not a chatbot that waits. It takes real actions across your apps, with your approval where it counts.</p></li>
+          <li><h3>Private by default</h3><p>Runs on your machine or server. Your data and business logic never touch a platform you don't control.</p></li>
+        </ul>
       </div>
-      <div style="display:flex;flex-direction:column;gap:14px">
-        <div style="padding:24px;background:#111318;border:1px solid #2a2d38;border-radius:14px">
-          <h3 style="font-family:'Cabinet Grotesk',sans-serif;font-weight:700;font-size:18px;margin-bottom:8px">Does things, not just says things</h3>
-          <p style="font-size:15px;line-height:1.55;color:#8b8f9e">Not a chatbot that waits. It takes real actions across your apps, with your approval where it counts.</p>
+      <aside class="panel-ink box" aria-labelledby="box-h">
+        <span class="mono">The A3 Lab Automation Box</span>
+        <h3 id="box-h">Your whole automation system. Plug it in. Turn it on.</h3>
+        <p>A pre-configured mini PC with your AI workflows already installed, tested and ready to run 24/7 from your home or office.</p>
+        <dl class="specs">
+          <div><dt>Form</dt><dd>Mini PC</dd></div>
+          <div><dt>Memory</dt><dd>32&nbsp;GB RAM</dd></div>
+          <div><dt>Storage</dt><dd>512&nbsp;GB NVMe</dd></div>
+          <div><dt>Processor</dt><dd>AMD Ryzen&nbsp;7</dd></div>
+          <div><dt>Software</dt><dd>Workflows installed and tested</dd></div>
+          <div><dt>Runtime</dt><dd>24/7, home or office</dd></div>
+        </dl>
+        <a class="btn" href="https://calendly.com/goyalpriyanshu1996/30min" target="_blank" rel="noopener">Ask about the Box</a>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="sec tight" id="proof">
+  <div class="wrap">
+    <div class="margin mono"><span class="idx">§ 06</span><span class="nm">Who builds this</span></div>
+    <div>
+      <div class="sec-head">
+        <h2>Built by an operator who ships production AI on his own money.</h2>
+        <p class="sub">A3 Lab is a Vancouver studio led by Priyanshu Goyal. Before building brains for clients, the same stack shipped and ran the systems below, in production, with real stakes.</p>
+      </div>
+      <ul class="who">
+        <li><span class="mono st">Live system</span><div><h3>Algorithmic trading bridge</h3><p>Multi-symbol AI trading system running live on a funded account. Claude makes the calls, MT5 executes, with hard safety gates and a human approval boundary in between.</p></div><span class="mono stk">Claude + MT5 + Python</span></li>
+        <li><span class="mono st">Shipped product</span><div><h3>PROOF, a privacy-first social app</h3><p>Full mobile and API product: 70 screens, 59 API routes, 222 backend tests and audited end-to-end encryption. The same engineering bar applies to client builds.</p></div><span class="mono stk">React Native + Expo + Express</span></li>
+        <li><span class="mono st">Production pipeline</span><div><h3>Agentic trend intelligence</h3><p>Trend discovery to storefront publishing, end to end: agent orchestration with approval gates in Slack, hardened with CI/CD and live monitoring.</p></div><span class="mono stk">LangGraph + Gemini + Shopify</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="process">
+  <div class="wrap">
+    <div class="margin mono"><span class="idx">§ 07</span><span class="nm">How an engagement runs</span></div>
+    <div>
+      <div class="sec-head"><h2>First call to live system, in four steps.</h2></div>
+      <ol class="steps">
+        <li><span class="sn">01</span><h3>Discovery call</h3><p>Free, 30 minutes. We map where your knowledge lives, where the hours leak, and what to build first.</p></li>
+        <li><span class="sn">02</span><h3>Blueprint</h3><p>Before you commit, you see the architecture: which sources connect, which agents act, what it should save you.</p></li>
+        <li><span class="sn">03</span><h3>Build and test</h3><p>We build on your real data and iterate with you. You get a live demo, documentation and a handover walkthrough.</p></li>
+        <li><span class="sn">04</span><h3>Launch and tune</h3><p>It goes live, with you in the approval loop. We monitor, fix edge cases and keep tuning as your tools evolve.</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="sec tight" id="roi">
+  <div class="wrap">
+    <div class="margin mono"><span class="idx">§ 08</span><span class="nm">The math</span></div>
+    <div>
+      <div class="sec-head">
+        <h2>What manual work costs, and how fast a brain pays it back.</h2>
+        <p class="sub">Rough numbers on purpose. Drag the sliders to match your team; we scope the real ones on the call.</p>
+      </div>
+      <div class="roi">
+        <div>
+          <div class="sl"><div class="top"><label for="roiPeople">People doing manual tasks</label><span class="val" id="roiPeopleV">4</span></div><input id="roiPeople" type="range" min="1" max="50" step="1" value="4"></div>
+          <div class="sl"><div class="top"><label for="roiHrs">Repetitive hours per person, per week</label><span class="val" id="roiHrsV">10 hrs</span></div><input id="roiHrs" type="range" min="2" max="40" step="1" value="10"></div>
+          <div class="sl"><div class="top"><label for="roiRate">Average hourly cost (CAD)</label><span class="val" id="roiRateV">$45/hr</span></div><input id="roiRate" type="range" min="20" max="200" step="5" value="45"></div>
+          <div class="sl"><div class="top"><label for="roiPct">Share of those tasks that can be automated</label><span class="val" id="roiPctV">60%</span></div><input id="roiPct" type="range" min="10" max="90" step="5" value="60"></div>
         </div>
-        <div style="padding:24px;background:#111318;border:1px solid #2a2d38;border-radius:14px">
-          <h3 style="font-family:'Cabinet Grotesk',sans-serif;font-weight:700;font-size:18px;margin-bottom:8px">Private by default</h3>
-          <p style="font-size:15px;line-height:1.55;color:#8b8f9e">Runs on your machine or server. Your data and business logic never touch a platform you don't control.</p>
+        <div class="out panel-ink" aria-live="polite" aria-atomic="false">
+          <div><span class="mono">Cost of manual work</span><div class="big-n side"><span id="roiMonthly">$7,794</span> <small>/month</small></div></div>
+          <hr>
+          <div><span class="mono">Recoverable with automation</span><div class="big-n main"><span id="roiRecover">$3,741</span> <small>/month</small></div><p class="freed"><span id="roiFreed">83</span> hours handed back to your team every month</p></div>
+          <hr>
+          <div><span class="mono">A $4k Pilot Brain pays for itself in</span><div class="big-n side" id="roiPayback">about 5 weeks</div></div>
+          <p class="note">Assumes 80% of targeted tasks automate cleanly. Conservative on purpose; real numbers get scoped on the call.</p>
         </div>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- AUTOMATION BOX -->
-  <section data-reveal="" style="padding:clamp(70px,12vh,120px) clamp(20px,5vw,48px);border-top:1px solid #1f2230;background:#0c0d12">
-    <div style="max-width:1180px;margin:0 auto;padding:clamp(32px,5vw,56px);background:linear-gradient(120deg,#0f1813,#0b1611);border:1px solid #2a2d38;border-radius:20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:32px">
-      <div style="max-width:600px">
-        <p style="font-size:13px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#2ee6a0;margin-bottom:14px">The A3 Lab Automation Box</p>
-        <h2 style="font-family:'Cabinet Grotesk',sans-serif;font-weight:800;font-size:clamp(1.7rem,1.2rem+1.6vw,2.6rem);line-height:1.1;letter-spacing:-0.02em;margin-bottom:16px">Your whole automation system. Plug it in. Turn it on.</h2>
-        <p style="font-size:16px;line-height:1.6;color:#8b8f9e">A pre-configured mini PC with your AI workflows already installed, tested and ready to run 24/7 from your home or office. 32&nbsp;GB RAM, 512&nbsp;GB NVMe, AMD Ryzen&nbsp;7.</p>
+<section class="sec" id="pricing">
+  <div class="wrap">
+    <div class="margin mono"><span class="idx">§ 09</span><span class="nm">Pricing</span></div>
+    <div>
+      <div class="sec-head">
+        <h2>Start with a pilot. Grow into a brain that runs the place.</h2>
+        <p class="sub">Most teams start with a pilot on their real data, then grow into the full operating brain. Every build is scoped to your stack on the call.</p>
       </div>
-      <a href="https://calendly.com/goyalpriyanshu1996/30min" target="_blank" rel="noopener" style="background:#2ee6a0;color:#0a0b0f;text-decoration:none;font-weight:700;font-size:15.5px;padding:14px 28px;border-radius:11px;white-space:nowrap;transition:transform .18s,box-shadow .18s" style-hover="transform:translateY(-1px);box-shadow:0 0 26px rgba(46,230,160,0.4)">Ask about the Box</a>
-    </div>
-  </section>
-
-  <!-- PROOF -->
-  <section data-reveal="" style="padding:clamp(70px,12vh,120px) clamp(20px,5vw,48px);border-top:1px solid #1f2230;background:#0a0b0f">
-    <div style="max-width:1180px;margin:0 auto">
-      <div style="max-width:680px;margin-bottom:52px">
-        <p style="font-size:13px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#2ee6a0;margin-bottom:16px">Who builds this</p>
-        <h2 style="font-family:'Cabinet Grotesk',sans-serif;font-weight:800;font-size:clamp(1.9rem,1.2rem+2.2vw,3.2rem);line-height:1.08;letter-spacing:-0.02em;margin-bottom:18px">Built by an operator who ships production AI on his own money.</h2>
-        <p style="font-size:clamp(1.05rem,1rem+0.4vw,1.2rem);line-height:1.6;color:#8b8f9e">A3 Lab is a Vancouver studio led by Priyanshu Goyal. Before building brains for clients, the same stack shipped and ran the systems below, in production, with real stakes.</p>
+      <div class="cells tiers">
+        <div>
+          <h3>Pilot Brain</h3>
+          <p>Prove it on your real data in weeks.</p>
+          <div class="price">$4k <small>one-time</small></div>
+          <ul class="feat"><li>Connect up to 3 core sources</li><li>Ask-anything recall with sources</li><li>Live in 2 to 3 weeks</li></ul>
+          <a class="link" href="#contact">Start a pilot</a>
+        </div>
+        <div class="rec">
+          <span class="mono">Most teams start here</span>
+          <h3>Operating Brain</h3>
+          <p>The full brain, plus agents that act.</p>
+          <div class="price">$9k <small>+ $2k/mo</small></div>
+          <ul class="feat"><li>Unlimited sources, always in sync</li><li>Agents that draft &amp; act, with approval</li><li>Proactive alerts on what you'd miss</li><li>Tuning &amp; support included</li></ul>
+          <a class="btn" href="#contact">Plan your build</a>
+        </div>
+        <div>
+          <h3>Embedded</h3>
+          <p>We run the ops layer with you.</p>
+          <div class="price">$6k <small>/mo</small></div>
+          <ul class="feat"><li>Everything in Operating Brain</li><li>New workflows built monthly</li><li>Direct line to the people who built it</li></ul>
+          <a class="link" href="#contact">Discuss a retainer</a>
+        </div>
       </div>
-      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:18px">
-        <div style="padding:30px;background:#111318;border:1px solid #2a2d38;border-radius:16px;display:flex;flex-direction:column">
-          <div style="display:inline-flex;align-items:center;gap:7px;margin-bottom:14px"><span style="width:7px;height:7px;border-radius:50%;background:#2ee6a0;box-shadow:0 0 8px rgba(46,230,160,0.7)"></span><span style="font-size:11.5px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;color:#2ee6a0">Live system</span></div>
-          <h3 style="font-family:'Cabinet Grotesk',sans-serif;font-weight:700;font-size:20px;margin-bottom:10px">Algorithmic trading bridge</h3>
-          <p style="font-size:15px;line-height:1.55;color:#8b8f9e;flex:1">Multi-symbol AI trading system running live on a funded account. Claude makes the calls, MT5 executes, with hard safety gates and a human approval boundary in between.</p>
-          <span style="margin-top:16px;align-self:flex-start;font-size:12px;font-weight:500;color:#8b8f9e;background:#181a21;border:1px solid #2a2d38;border-radius:7px;padding:5px 10px">Claude + MT5 + Python</span>
-        </div>
-        <div style="padding:30px;background:#111318;border:1px solid #2a2d38;border-radius:16px;display:flex;flex-direction:column">
-          <div style="display:inline-flex;align-items:center;gap:7px;margin-bottom:14px"><span style="width:7px;height:7px;border-radius:50%;background:#8b8f9e"></span><span style="font-size:11.5px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;color:#8b8f9e">Shipped product</span></div>
-          <h3 style="font-family:'Cabinet Grotesk',sans-serif;font-weight:700;font-size:20px;margin-bottom:10px">PROOF, a privacy-first social app</h3>
-          <p style="font-size:15px;line-height:1.55;color:#8b8f9e;flex:1">Full mobile and API product: 70 screens, 59 API routes, 222 backend tests and audited end-to-end encryption. The same engineering bar applies to client builds.</p>
-          <span style="margin-top:16px;align-self:flex-start;font-size:12px;font-weight:500;color:#8b8f9e;background:#181a21;border:1px solid #2a2d38;border-radius:7px;padding:5px 10px">React Native + Expo + Express</span>
-        </div>
-        <div style="padding:30px;background:#111318;border:1px solid #2a2d38;border-radius:16px;display:flex;flex-direction:column">
-          <div style="display:inline-flex;align-items:center;gap:7px;margin-bottom:14px"><span style="width:7px;height:7px;border-radius:50%;background:#8b8f9e"></span><span style="font-size:11.5px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;color:#8b8f9e">Production pipeline</span></div>
-          <h3 style="font-family:'Cabinet Grotesk',sans-serif;font-weight:700;font-size:20px;margin-bottom:10px">Agentic trend intelligence</h3>
-          <p style="font-size:15px;line-height:1.55;color:#8b8f9e;flex:1">Trend discovery to storefront publishing, end to end: agent orchestration with approval gates in Slack, hardened with CI/CD and live monitoring.</p>
-          <span style="margin-top:16px;align-self:flex-start;font-size:12px;font-weight:500;color:#8b8f9e;background:#181a21;border:1px solid #2a2d38;border-radius:7px;padding:5px 10px">LangGraph + Gemini + Shopify</span>
-        </div>
+      <div class="note-row">
+        <p><strong>Just need one workflow?</strong> One-off builds, a lead pipeline, support bot or OpenClaw setup, start at $1.5k and ship in days. No brain required.</p>
+        <a class="link" href="#services">See the services &rarr;</a>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- PROCESS -->
-  <section id="process" data-reveal="" style="padding:clamp(70px,12vh,120px) clamp(20px,5vw,48px);border-top:1px solid #1f2230;background:#0c0d12">
-    <div style="max-width:1180px;margin:0 auto">
-      <div style="max-width:640px;margin-bottom:56px">
-        <p style="font-size:13px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#2ee6a0;margin-bottom:16px">How an engagement runs</p>
-        <h2 style="font-family:'Cabinet Grotesk',sans-serif;font-weight:800;font-size:clamp(1.9rem,1.2rem+2.2vw,3.2rem);line-height:1.08;letter-spacing:-0.02em">First call to live system, in four steps.</h2>
-      </div>
-      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px">
-        <div style="padding:28px;background:#111318;border:1px solid #2a2d38;border-radius:16px">
-          <span style="display:block;font-family:'Cabinet Grotesk',sans-serif;font-weight:800;font-size:20px;color:#2ee6a0;margin-bottom:14px">01</span>
-          <h3 style="font-family:'Cabinet Grotesk',sans-serif;font-weight:700;font-size:19px;margin-bottom:8px">Discovery call</h3>
-          <p style="font-size:15px;line-height:1.55;color:#8b8f9e">Free, 30 minutes. We map where your knowledge lives, where the hours leak, and what to build first.</p>
-        </div>
-        <div style="padding:28px;background:#111318;border:1px solid #2a2d38;border-radius:16px">
-          <span style="display:block;font-family:'Cabinet Grotesk',sans-serif;font-weight:800;font-size:20px;color:#2ee6a0;margin-bottom:14px">02</span>
-          <h3 style="font-family:'Cabinet Grotesk',sans-serif;font-weight:700;font-size:19px;margin-bottom:8px">Blueprint</h3>
-          <p style="font-size:15px;line-height:1.55;color:#8b8f9e">Before you commit, you see the architecture: which sources connect, which agents act, what it should save you.</p>
-        </div>
-        <div style="padding:28px;background:#111318;border:1px solid #2a2d38;border-radius:16px">
-          <span style="display:block;font-family:'Cabinet Grotesk',sans-serif;font-weight:800;font-size:20px;color:#2ee6a0;margin-bottom:14px">03</span>
-          <h3 style="font-family:'Cabinet Grotesk',sans-serif;font-weight:700;font-size:19px;margin-bottom:8px">Build and test</h3>
-          <p style="font-size:15px;line-height:1.55;color:#8b8f9e">We build on your real data and iterate with you. You get a live demo, documentation and a handover walkthrough.</p>
-        </div>
-        <div style="padding:28px;background:#111318;border:1px solid #2a2d38;border-radius:16px">
-          <span style="display:block;font-family:'Cabinet Grotesk',sans-serif;font-weight:800;font-size:20px;color:#f59e0b;margin-bottom:14px">04</span>
-          <h3 style="font-family:'Cabinet Grotesk',sans-serif;font-weight:700;font-size:19px;margin-bottom:8px">Launch and tune</h3>
-          <p style="font-size:15px;line-height:1.55;color:#8b8f9e">It goes live, with you in the approval loop. We monitor, fix edge cases and keep tuning as your tools evolve.</p>
-        </div>
+<section class="sec tight" id="faq">
+  <div class="wrap">
+    <div class="margin mono"><span class="idx">§ 10</span><span class="nm">FAQ</span></div>
+    <div>
+      <div class="sec-head"><h2>Common questions, straight answers.</h2></div>
+      <div class="faq">
+        <details><summary>What can you actually build?</summary><p>Anything that's structured knowledge work: lead research and enrichment, content pipelines, support triage, reporting, meeting prep, data entry. The second brain is the memory underneath; the workflows are what we build on top of it.</p></details>
+        <details><summary>How long does it take?</summary><p>One-off workflow builds ship in 1 to 5 business days. A Pilot Brain is live on your real data in 2 to 3 weeks. Every build includes testing, documentation and a handover call so you know exactly how it works.</p></details>
+        <details><summary>Do we need technical skills to use it?</summary><p>No. You ask questions in plain language, inside the tools you already use. We handle the setup, and you get clear documentation, a walkthrough and ongoing support.</p></details>
+        <details><summary>Is our data safe?</summary><p>Connections are read-only and encrypted, and the store is private and yours. For teams where privacy is non-negotiable, we deploy fully self-hosted setups (OpenClaw, the Automation Box) where nothing leaves machines you control.</p></details>
+        <details><summary>Do we need our own AI subscriptions?</summary><p>Yes, at least one provider account (Claude, OpenAI or Perplexity). We recommend the right one for your use case on the call and design the system to keep usage costs low.</p></details>
+        <details><summary>Can we start small?</summary><p>That's the recommended path. Most teams start with a single workflow build or a Pilot Brain, see the payback, then grow into the Operating Brain or a retainer. No pressure to commit upfront.</p></details>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- ROI -->
-  <section id="roi" data-reveal="" style="padding:clamp(70px,12vh,120px) clamp(20px,5vw,48px);border-top:1px solid #1f2230;background:#0a0b0f">
-    <div style="max-width:1180px;margin:0 auto">
-      <div style="max-width:660px;margin-bottom:48px">
-        <p style="font-size:13px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#2ee6a0;margin-bottom:16px">The math</p>
-        <h2 style="font-family:'Cabinet Grotesk',sans-serif;font-weight:800;font-size:clamp(1.9rem,1.2rem+2.2vw,3.2rem);line-height:1.08;letter-spacing:-0.02em;margin-bottom:18px">What manual work costs, and how fast a brain pays it back.</h2>
-        <p style="font-size:clamp(1.05rem,1rem+0.4vw,1.2rem);line-height:1.6;color:#8b8f9e">Rough numbers on purpose. Drag the sliders to match your team; we scope the real ones on the call.</p>
-      </div>
-      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px;align-items:stretch">
-        <div style="padding:32px;background:#111318;border:1px solid #2a2d38;border-radius:16px;display:flex;flex-direction:column;gap:28px">
-          <div>
-            <div style="display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:12px">
-              <label for="roiPeople" style="font-size:14.5px;color:#8b8f9e">People doing manual tasks</label>
-              <span style="font-family:'Cabinet Grotesk',sans-serif;font-weight:800;font-size:19px;color:#e4e6ec">{{ roiPeople }}</span>
-            </div>
-            <input id="roiPeople" type="range" min="1" max="50" step="1" data-k="roiPeople" value="{{ roiPeople }}" onchange="{{ onRoi }}" style="width:100%;height:18px">
-          </div>
-          <div>
-            <div style="display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:12px">
-              <label for="roiHrs" style="font-size:14.5px;color:#8b8f9e">Repetitive hours per person, per week</label>
-              <span style="font-family:'Cabinet Grotesk',sans-serif;font-weight:800;font-size:19px;color:#e4e6ec">{{ roiHrsDisp }}</span>
-            </div>
-            <input id="roiHrs" type="range" min="2" max="40" step="1" data-k="roiHrs" value="{{ roiHrs }}" onchange="{{ onRoi }}" style="width:100%;height:18px">
-          </div>
-          <div>
-            <div style="display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:12px">
-              <label for="roiRate" style="font-size:14.5px;color:#8b8f9e">Average hourly cost (CAD)</label>
-              <span style="font-family:'Cabinet Grotesk',sans-serif;font-weight:800;font-size:19px;color:#e4e6ec">{{ roiRateDisp }}</span>
-            </div>
-            <input id="roiRate" type="range" min="20" max="200" step="5" data-k="roiRate" value="{{ roiRate }}" onchange="{{ onRoi }}" style="width:100%;height:18px">
-          </div>
-          <div>
-            <div style="display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:12px">
-              <label for="roiPct" style="font-size:14.5px;color:#8b8f9e">Share of those tasks that can be automated</label>
-              <span style="font-family:'Cabinet Grotesk',sans-serif;font-weight:800;font-size:19px;color:#e4e6ec">{{ roiPctDisp }}</span>
-            </div>
-            <input id="roiPct" type="range" min="10" max="90" step="5" data-k="roiPct" value="{{ roiPct }}" onchange="{{ onRoi }}" style="width:100%;height:18px">
-          </div>
-        </div>
-        <div style="padding:32px;background:#111318;border:1px solid #2a2d38;border-radius:16px;display:flex;flex-direction:column;justify-content:space-between;gap:24px">
-          <div>
-            <p style="font-size:12.5px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;color:#8b8f9e;margin-bottom:8px">Cost of manual work</p>
-            <div style="font-family:'Cabinet Grotesk',sans-serif;font-weight:800;font-size:clamp(2.2rem,3.4vw,3rem);line-height:1;color:#e4e6ec">{{ roiMonthly }}<span style="font-size:17px;font-weight:500;color:#8b8f9e"> /month</span></div>
-          </div>
-          <div style="height:1px;background:#1f2230"></div>
-          <div>
-            <p style="font-size:12.5px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;color:#2ee6a0;margin-bottom:8px">Recoverable with automation</p>
-            <div style="font-family:'Cabinet Grotesk',sans-serif;font-weight:800;font-size:clamp(2.2rem,3.4vw,3rem);line-height:1;color:#2ee6a0">{{ roiRecover }}<span style="font-size:17px;font-weight:500;color:#8b8f9e"> /month</span></div>
-            <p style="font-size:14.5px;color:#8b8f9e;margin-top:10px">{{ roiFreed }} hours handed back to your team every month</p>
-          </div>
-          <div style="height:1px;background:#1f2230"></div>
-          <div>
-            <p style="font-size:12.5px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;color:#f59e0b;margin-bottom:8px">A $4k Pilot Brain pays for itself in</p>
-            <div style="font-family:'Cabinet Grotesk',sans-serif;font-weight:800;font-size:clamp(1.6rem,2.4vw,2.1rem);line-height:1;color:#e4e6ec">{{ roiPayback }}</div>
-          </div>
-          <p style="font-size:12.5px;line-height:1.5;color:#5a5e6e">Assumes 80% of targeted tasks automate cleanly. Conservative on purpose; real numbers get scoped on the call.</p>
-        </div>
+<section class="band" id="contact">
+  <div class="wrap">
+    <div>
+      <span class="mono">§ 11 Contact</span>
+      <h2>Give your business a memory.</h2>
+      <p class="lead">A 30-minute call or a two-line note. We look at where your knowledge lives today and map what a second brain would change. No deck, no pitch.</p>
+      <h3>Fastest: book the call.</h3>
+      <p>We map your workflows live and tell you what we'd build first, even if you never hire us.</p>
+      <div class="actions">
+        <a class="btn" href="https://calendly.com/goyalpriyanshu1996/30min" target="_blank" rel="noopener">Book a 30-minute call</a>
+        <a class="link" href="mailto:hello@a3lab.ca">hello@a3lab.ca</a>
+        <a class="link" href="audit.html">Or take the 2-minute audit</a>
       </div>
     </div>
-  </section>
+    <form class="panel" name="contact" method="POST" action="/thanks.html" data-netlify="true" netlify-honeypot="bot-field">
+      <input type="hidden" name="form-name" value="contact">
+      <p class="hp" aria-hidden="true"><label>Don't fill this out if you're human: <input name="bot-field" tabindex="-1"></label></p>
+      <h3>Or tell us what's eating your time.</h3>
+      <div class="two-f">
+        <div class="field"><label for="fName">Name</label><input id="fName" name="name" type="text" required autocomplete="name"></div>
+        <div class="field"><label for="fEmail">Work email</label><input id="fEmail" name="email" type="email" required autocomplete="email"></div>
+      </div>
+      <div class="field"><label for="fCompany">Company <span class="opt">(optional)</span></label><input id="fCompany" name="company" type="text" autocomplete="organization"></div>
+      <div class="field"><label for="fMsg">What should it remember, or automate?</label><textarea id="fMsg" name="message" rows="4" required></textarea></div>
+      <button class="btn" type="submit">Send it over</button>
+      <p class="fine">Or email <a href="mailto:hello@a3lab.ca">hello@a3lab.ca</a> directly, or <a href="https://calendly.com/goyalpriyanshu1996/30min" target="_blank" rel="noopener">book a call</a>.</p>
+    </form>
+  </div>
+</section>
 
-  <section id="pricing" data-reveal="" style="padding:clamp(70px,12vh,120px) clamp(20px,5vw,48px);border-top:1px solid #1f2230;background:#0c0d12">
-    <div style="max-width:1180px;margin:0 auto">
-      <div style="max-width:640px;margin-bottom:16px">
-        <p style="font-size:13px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#2ee6a0;margin-bottom:16px">Pricing</p>
-        <h2 style="font-family:'Cabinet Grotesk',sans-serif;font-weight:800;font-size:clamp(1.9rem,1.2rem+2.2vw,3.2rem);line-height:1.08;letter-spacing:-0.02em">Start with a pilot. Grow into a brain that runs the place.</h2>
-      </div>
-      <p style="font-size:14px;color:#8b8f9e;margin-bottom:42px;max-width:580px;line-height:1.55">Most teams start with a pilot on their real data, then grow into the full operating brain. Every build is scoped to your stack on the call.</p>
-      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px">
-        <div style="padding:34px;background:#111318;border:1px solid #2a2d38;border-radius:18px;display:flex;flex-direction:column">
-          <h3 style="font-family:'Cabinet Grotesk',sans-serif;font-weight:700;font-size:22px;margin-bottom:6px">Pilot Brain</h3>
-          <p style="font-size:15px;color:#8b8f9e;line-height:1.5;margin-bottom:22px">Prove it on your real data in weeks.</p>
-          <div style="font-family:'Cabinet Grotesk',sans-serif;font-weight:800;font-size:40px;margin-bottom:4px">$4k<span style="font-size:16px;font-weight:500;color:#8b8f9e"> one-time</span></div>
-          <div style="height:1px;background:#2a2d38;margin:22px 0"></div>
-          <div style="display:flex;flex-direction:column;gap:11px;font-size:15px;color:#cdd0da;flex:1">
-            <span>Connect up to 3 core sources</span><span>Ask-anything recall with sources</span><span>Live in 2–3 weeks</span>
-          </div>
-          <a href="#contact" style="margin-top:26px;text-align:center;border:1px solid #2a2d38;color:#e4e6ec;text-decoration:none;font-weight:600;font-size:15px;padding:13px;border-radius:10px;transition:border-color .18s,color .18s" style-hover="border-color:#2ee6a0;color:#2ee6a0">Start a pilot</a>
-        </div>
-        <div style="padding:34px;background:#0f1813;border:1.5px solid #2ee6a0;border-radius:18px;display:flex;flex-direction:column;position:relative;box-shadow:0 0 40px rgba(46,230,160,0.1)">
-          <span style="position:absolute;top:-12px;left:34px;background:#2ee6a0;color:#0a0b0f;font-size:12px;font-weight:700;letter-spacing:0.03em;padding:4px 11px;border-radius:7px">MOST TEAMS START HERE</span>
-          <h3 style="font-family:'Cabinet Grotesk',sans-serif;font-weight:700;font-size:22px;margin-bottom:6px">Operating Brain</h3>
-          <p style="font-size:15px;color:#8b8f9e;line-height:1.5;margin-bottom:22px">The full brain, plus agents that act.</p>
-          <div style="font-family:'Cabinet Grotesk',sans-serif;font-weight:800;font-size:40px;margin-bottom:4px">$9k<span style="font-size:16px;font-weight:500;color:#8b8f9e"> + $2k/mo</span></div>
-          <div style="height:1px;background:#2a2d38;margin:22px 0"></div>
-          <div style="display:flex;flex-direction:column;gap:11px;font-size:15px;color:#cdd0da;flex:1">
-            <span>Unlimited sources, always in sync</span><span>Agents that draft &amp; act, with approval</span><span>Proactive alerts on what you'd miss</span><span>Tuning &amp; support included</span>
-          </div>
-          <a href="#contact" style="margin-top:26px;text-align:center;background:#2ee6a0;color:#0a0b0f;text-decoration:none;font-weight:700;font-size:15px;padding:13px;border-radius:10px;transition:transform .18s,box-shadow .18s" style-hover="transform:translateY(-1px);box-shadow:0 0 24px rgba(46,230,160,0.35)">Plan your build</a>
-        </div>
-        <div style="padding:34px;background:#111318;border:1px solid #2a2d38;border-radius:18px;display:flex;flex-direction:column">
-          <h3 style="font-family:'Cabinet Grotesk',sans-serif;font-weight:700;font-size:22px;margin-bottom:6px">Embedded</h3>
-          <p style="font-size:15px;color:#8b8f9e;line-height:1.5;margin-bottom:22px">We run the ops layer with you.</p>
-          <div style="font-family:'Cabinet Grotesk',sans-serif;font-weight:800;font-size:40px;margin-bottom:4px">$6k<span style="font-size:16px;font-weight:500;color:#8b8f9e">/mo</span></div>
-          <div style="height:1px;background:#2a2d38;margin:22px 0"></div>
-          <div style="display:flex;flex-direction:column;gap:11px;font-size:15px;color:#cdd0da;flex:1">
-            <span>Everything in Operating Brain</span><span>New workflows built monthly</span><span>Direct line to the people who built it</span>
-          </div>
-          <a href="#contact" style="margin-top:26px;text-align:center;border:1px solid #2a2d38;color:#e4e6ec;text-decoration:none;font-weight:600;font-size:15px;padding:13px;border-radius:10px;transition:border-color .18s,color .18s" style-hover="border-color:#2ee6a0;color:#2ee6a0">Discuss a retainer</a>
-        </div>
-      </div>
-      <div style="margin-top:18px;padding:26px 30px;background:#111318;border:1px solid #2a2d38;border-radius:16px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px">
-        <p style="font-size:15.5px;line-height:1.55;color:#8b8f9e;max-width:640px"><span style="color:#e4e6ec;font-weight:700">Just need one workflow?</span> One-off builds, a lead pipeline, support bot or OpenClaw setup, start at $1.5k and ship in days. No brain required.</p>
-        <a href="#services" style="font-size:14px;font-weight:600;color:#2ee6a0;text-decoration:none;white-space:nowrap">See the services →</a>
-      </div>
-    </div>
-  </section>
+</main>
 
-  <!-- FAQ -->
-  <section id="faq" data-reveal="" style="padding:clamp(70px,12vh,120px) clamp(20px,5vw,48px);border-top:1px solid #1f2230;background:#0a0b0f">
-    <div style="max-width:900px;margin:0 auto">
-      <div style="max-width:640px;margin-bottom:48px">
-        <p style="font-size:13px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#2ee6a0;margin-bottom:16px">FAQ</p>
-        <h2 style="font-family:'Cabinet Grotesk',sans-serif;font-weight:800;font-size:clamp(1.9rem,1.2rem+2.2vw,3.2rem);line-height:1.08;letter-spacing:-0.02em">Common questions, straight answers.</h2>
-      </div>
-      <div style="display:flex;flex-direction:column;gap:12px">
-        <details style="background:#111318;border:1px solid #2a2d38;border-radius:14px;overflow:hidden">
-          <summary style="display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 24px;cursor:pointer;list-style:none;font-family:'Cabinet Grotesk',sans-serif;font-weight:700;font-size:17px;color:#e4e6ec">What can you actually build?<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2ee6a0" stroke-width="2.2" stroke-linecap="round" style="flex:none;transition:transform .18s cubic-bezier(.16,1,.3,1)"><path d="M12 5v14M5 12h14"></path></svg></summary>
-          <p style="padding:0 24px 22px;font-size:15.5px;line-height:1.6;color:#8b8f9e">Anything that's structured knowledge work: lead research and enrichment, content pipelines, support triage, reporting, meeting prep, data entry. The second brain is the memory underneath; the workflows are what we build on top of it.</p>
-        </details>
-        <details style="background:#111318;border:1px solid #2a2d38;border-radius:14px;overflow:hidden">
-          <summary style="display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 24px;cursor:pointer;list-style:none;font-family:'Cabinet Grotesk',sans-serif;font-weight:700;font-size:17px;color:#e4e6ec">How long does it take?<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2ee6a0" stroke-width="2.2" stroke-linecap="round" style="flex:none;transition:transform .18s cubic-bezier(.16,1,.3,1)"><path d="M12 5v14M5 12h14"></path></svg></summary>
-          <p style="padding:0 24px 22px;font-size:15.5px;line-height:1.6;color:#8b8f9e">One-off workflow builds ship in 1 to 5 business days. A Pilot Brain is live on your real data in 2 to 3 weeks. Every build includes testing, documentation and a handover call so you know exactly how it works.</p>
-        </details>
-        <details style="background:#111318;border:1px solid #2a2d38;border-radius:14px;overflow:hidden">
-          <summary style="display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 24px;cursor:pointer;list-style:none;font-family:'Cabinet Grotesk',sans-serif;font-weight:700;font-size:17px;color:#e4e6ec">Do we need technical skills to use it?<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2ee6a0" stroke-width="2.2" stroke-linecap="round" style="flex:none;transition:transform .18s cubic-bezier(.16,1,.3,1)"><path d="M12 5v14M5 12h14"></path></svg></summary>
-          <p style="padding:0 24px 22px;font-size:15.5px;line-height:1.6;color:#8b8f9e">No. You ask questions in plain language, inside the tools you already use. We handle the setup, and you get clear documentation, a walkthrough and ongoing support.</p>
-        </details>
-        <details style="background:#111318;border:1px solid #2a2d38;border-radius:14px;overflow:hidden">
-          <summary style="display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 24px;cursor:pointer;list-style:none;font-family:'Cabinet Grotesk',sans-serif;font-weight:700;font-size:17px;color:#e4e6ec">Is our data safe?<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2ee6a0" stroke-width="2.2" stroke-linecap="round" style="flex:none;transition:transform .18s cubic-bezier(.16,1,.3,1)"><path d="M12 5v14M5 12h14"></path></svg></summary>
-          <p style="padding:0 24px 22px;font-size:15.5px;line-height:1.6;color:#8b8f9e">Connections are read-only and encrypted, and the store is private and yours. For teams where privacy is non-negotiable, we deploy fully self-hosted setups (OpenClaw, the Automation Box) where nothing leaves machines you control.</p>
-        </details>
-        <details style="background:#111318;border:1px solid #2a2d38;border-radius:14px;overflow:hidden">
-          <summary style="display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 24px;cursor:pointer;list-style:none;font-family:'Cabinet Grotesk',sans-serif;font-weight:700;font-size:17px;color:#e4e6ec">Do we need our own AI subscriptions?<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2ee6a0" stroke-width="2.2" stroke-linecap="round" style="flex:none;transition:transform .18s cubic-bezier(.16,1,.3,1)"><path d="M12 5v14M5 12h14"></path></svg></summary>
-          <p style="padding:0 24px 22px;font-size:15.5px;line-height:1.6;color:#8b8f9e">Yes, at least one provider account (Claude, OpenAI or Perplexity). We recommend the right one for your use case on the call and design the system to keep usage costs low.</p>
-        </details>
-        <details style="background:#111318;border:1px solid #2a2d38;border-radius:14px;overflow:hidden">
-          <summary style="display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 24px;cursor:pointer;list-style:none;font-family:'Cabinet Grotesk',sans-serif;font-weight:700;font-size:17px;color:#e4e6ec">Can we start small?<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2ee6a0" stroke-width="2.2" stroke-linecap="round" style="flex:none;transition:transform .18s cubic-bezier(.16,1,.3,1)"><path d="M12 5v14M5 12h14"></path></svg></summary>
-          <p style="padding:0 24px 22px;font-size:15.5px;line-height:1.6;color:#8b8f9e">That's the recommended path. Most teams start with a single workflow build or a Pilot Brain, see the payback, then grow into the Operating Brain or a retainer. No pressure to commit upfront.</p>
-        </details>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot">
+      <p>A second brain for your business, plus the agents to act on it. A Vancouver studio led by Priyanshu Goyal.</p>
+      <div class="fcols">
+        <nav aria-label="Services">
+          <span class="mono">Services</span>
+          <a href="services.html#lead-enrichment">Lead Enrichment</a>
+          <a href="services.html#ai-content-engines">AI Content Engines</a>
+          <a href="services.html#customer-support-bots">Support Bots</a>
+          <a href="services.html#openclaw-setup">OpenClaw Setup</a>
+        </nav>
+        <nav aria-label="Who it's for">
+          <span class="mono">Who it's for</span>
+          <a href="segments.html#recruiting">For Recruiting</a>
+          <a href="segments.html#legal">For Law &amp; Accounting</a>
+          <a href="segments.html#property">For Property Mgmt</a>
+          <a href="segments.html#insurance">For Insurance</a>
+          <a href="#how">How it works</a>
+          <a href="#pricing">Pricing</a>
+        </nav>
+        <nav aria-label="Talk to us">
+          <span class="mono">Talk to us</span>
+          <a href="https://calendly.com/goyalpriyanshu1996/30min" target="_blank" rel="noopener">Book a call</a>
+          <a href="audit.html">Free automation audit</a>
+          <a href="mailto:hello@a3lab.ca">hello@a3lab.ca</a>
+          <a href="privacy.html">Privacy</a>
+        </nav>
       </div>
     </div>
-  </section>
-
-  <!-- CTA -->
-  <section id="contact" data-reveal="" style="padding:clamp(80px,14vh,130px) clamp(20px,5vw,48px);border-top:1px solid #1f2230;background:#0c0d12">
-    <div style="max-width:1180px;margin:0 auto">
-      <div style="max-width:660px;margin-bottom:48px">
-        <h2 style="font-family:'Cabinet Grotesk',sans-serif;font-weight:800;font-size:clamp(2.1rem,1.4rem+2.6vw,3.8rem);line-height:1.05;letter-spacing:-0.025em;margin-bottom:20px">Give your business a memory.</h2>
-        <p style="font-size:clamp(1.1rem,1rem+0.4vw,1.25rem);line-height:1.6;color:#8b8f9e">A 30-minute call or a two-line note. We look at where your knowledge lives today and map what a second brain would change. No deck, no pitch.</p>
-      </div>
-      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px;align-items:stretch">
-        <div style="padding:clamp(28px,4vw,40px);background:linear-gradient(135deg,#0f1813,#0b1611);border:1px solid #2ee6a0;border-radius:18px;display:flex;flex-direction:column;justify-content:center;gap:14px;box-shadow:0 0 40px rgba(46,230,160,0.08)">
-          <h3 style="font-family:'Cabinet Grotesk',sans-serif;font-weight:700;font-size:22px">Fastest: book the call.</h3>
-          <p style="font-size:15.5px;line-height:1.6;color:#8b8f9e;margin-bottom:8px">We map your workflows live and tell you what we'd build first, even if you never hire us.</p>
-          <a href="https://calendly.com/goyalpriyanshu1996/30min" target="_blank" rel="noopener" style="align-self:flex-start;background:#2ee6a0;color:#0a0b0f;text-decoration:none;font-weight:700;font-size:16px;padding:14px 28px;border-radius:11px;transition:transform .18s,box-shadow .18s" style-hover="transform:translateY(-1px);box-shadow:0 0 26px rgba(46,230,160,0.4)">Book a 30-minute call</a>
-          <div style="display:flex;flex-wrap:wrap;gap:16px;margin-top:6px">
-            <a href="mailto:hello@a3lab.ca" style="color:#8b8f9e;text-decoration:none;font-weight:500;font-size:14.5px;border-bottom:1px solid #2a2d38;padding-bottom:2px" style-hover="color:#2ee6a0;border-color:#2ee6a0">hello@a3lab.ca</a>
-            <a href="audit.html" style="color:#8b8f9e;text-decoration:none;font-weight:500;font-size:14.5px;border-bottom:1px solid #2a2d38;padding-bottom:2px" style-hover="color:#2ee6a0;border-color:#2ee6a0">Or take the 2-minute audit</a>
-          </div>
-        </div>
-        <form name="contact" method="POST" action="/thanks.html" data-netlify="true" netlify-honeypot="bot-field" style="padding:clamp(28px,4vw,40px);background:#111318;border:1px solid #2a2d38;border-radius:18px;display:flex;flex-direction:column;gap:16px">
-          <input type="hidden" name="form-name" value="contact">
-          <p style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden">
-            <label>Don't fill this out if you're human: <input name="bot-field" onchange="{{ onField }}"></label>
-          </p>
-          <h3 style="font-family:'Cabinet Grotesk',sans-serif;font-weight:700;font-size:22px;margin-bottom:2px">Or tell us what's eating your time.</h3>
-          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px">
-            <div style="display:flex;flex-direction:column;gap:7px">
-              <label for="fName" style="font-size:13.5px;font-weight:500;color:#8b8f9e">Name</label>
-              <input id="fName" name="name" data-k="fName" required="" value="{{ fName }}" onchange="{{ onField }}" style="background:#111318;border:1.5px solid #2a2d38;border-radius:10px;padding:12px 14px;font-size:15px;color:#e4e6ec;font-family:Satoshi,sans-serif;outline:none;width:100%" style-focus="border-color:#2ee6a0;box-shadow:0 0 0 3px rgba(46,230,160,0.15)">
-            </div>
-            <div style="display:flex;flex-direction:column;gap:7px">
-              <label for="fEmail" style="font-size:13.5px;font-weight:500;color:#8b8f9e">Work email</label>
-              <input id="fEmail" name="email" data-k="fEmail" type="email" required="" value="{{ fEmail }}" onchange="{{ onField }}" style="background:#111318;border:1.5px solid #2a2d38;border-radius:10px;padding:12px 14px;font-size:15px;color:#e4e6ec;font-family:Satoshi,sans-serif;outline:none;width:100%" style-focus="border-color:#2ee6a0;box-shadow:0 0 0 3px rgba(46,230,160,0.15)">
-            </div>
-          </div>
-          <div style="display:flex;flex-direction:column;gap:7px">
-            <label for="fCompany" style="font-size:13.5px;font-weight:500;color:#8b8f9e">Company <span style="color:#5a5e6e;font-weight:400">(optional)</span></label>
-            <input id="fCompany" name="company" data-k="fCompany" value="{{ fCompany }}" onchange="{{ onField }}" style="background:#111318;border:1.5px solid #2a2d38;border-radius:10px;padding:12px 14px;font-size:15px;color:#e4e6ec;font-family:Satoshi,sans-serif;outline:none;width:100%" style-focus="border-color:#2ee6a0;box-shadow:0 0 0 3px rgba(46,230,160,0.15)">
-          </div>
-          <div style="display:flex;flex-direction:column;gap:7px">
-            <label for="fMsg" style="font-size:13.5px;font-weight:500;color:#8b8f9e">What should it remember, or automate?</label>
-            <textarea id="fMsg" name="message" data-k="fMsg" required="" rows="4" value="{{ fMsg }}" onchange="{{ onField }}" style="background:#111318;border:1.5px solid #2a2d38;border-radius:10px;padding:12px 14px;font-size:15px;color:#e4e6ec;font-family:Satoshi,sans-serif;outline:none;resize:vertical;min-height:120px;width:100%" style-focus="border-color:#2ee6a0;box-shadow:0 0 0 3px rgba(46,230,160,0.15)"></textarea>
-          </div>
-          <button type="submit" style="align-self:flex-start;appearance:none;cursor:pointer;background:#2ee6a0;border:none;color:#0a0b0f;font-family:Satoshi,sans-serif;font-weight:700;font-size:15px;padding:13px 26px;border-radius:11px;transition:transform .18s,box-shadow .18s" style-hover="transform:translateY(-1px);box-shadow:0 0 24px rgba(46,230,160,0.35)">Send it over</button>
-          <p style="font-size:12.5px;line-height:1.5;color:#5a5e6e">Or email <a href="mailto:hello@a3lab.ca" style="color:#8b8f9e;text-decoration:none;border-bottom:1px solid #2a2d38" style-hover="color:#2ee6a0;border-color:#2ee6a0">hello@a3lab.ca</a> directly, or <a href="https://calendly.com/goyalpriyanshu1996/30min" target="_blank" rel="noopener" style="color:#8b8f9e;text-decoration:none;border-bottom:1px solid #2a2d38" style-hover="color:#2ee6a0;border-color:#2ee6a0">book a call</a>.</p>
-        </form>
-      </div>
-    </div>
-  </section>
-
-  <!-- FOOTER -->
-  <footer style="padding:56px clamp(20px,5vw,48px) 40px;border-top:1px solid #1f2230;background:#0a0b0f">
-    <div style="max-width:1180px;margin:0 auto">
-      <div style="display:flex;flex-wrap:wrap;gap:40px;justify-content:space-between;margin-bottom:40px">
-        <div style="max-width:280px">
-          <div style="display:flex;align-items:center;gap:9px;margin-bottom:14px">
-            <div style="width:22px;height:22px;border-radius:6px;background:linear-gradient(135deg,#2ee6a0,#14b37d);display:flex;align-items:center;justify-content:center;font-family:'Cabinet Grotesk',sans-serif;font-weight:800;font-size:12px;color:#06160f">A</div>
-            <span style="font-family:'Cabinet Grotesk',sans-serif;font-weight:800;font-size:15px">A3&nbsp;LAB</span>
-          </div>
-          <p style="font-size:14px;line-height:1.55;color:#5a5e6e">A second brain for your business, plus the agents to act on it. A Vancouver studio led by Priyanshu Goyal.</p>
-        </div>
-        <div style="display:flex;gap:48px;flex-wrap:wrap">
-          <div style="display:flex;flex-direction:column;gap:11px">
-            <span style="font-size:12px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;color:#8b8f9e;margin-bottom:3px">Services</span>
-            <a href="services.html#lead-enrichment" style="font-size:14px;color:#cdd0da;text-decoration:none" style-hover="color:#2ee6a0">Lead Enrichment</a>
-            <a href="services.html#ai-content-engines" style="font-size:14px;color:#cdd0da;text-decoration:none" style-hover="color:#2ee6a0">AI Content Engines</a>
-            <a href="services.html#customer-support-bots" style="font-size:14px;color:#cdd0da;text-decoration:none" style-hover="color:#2ee6a0">Support Bots</a>
-            <a href="services.html#openclaw-setup" style="font-size:14px;color:#cdd0da;text-decoration:none" style-hover="color:#2ee6a0">OpenClaw Setup</a>
-          </div>
-          <div style="display:flex;flex-direction:column;gap:11px">
-            <span style="font-size:12px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;color:#8b8f9e;margin-bottom:3px">Who it's for</span>
-            <a href="segments.html#recruiting" style="font-size:14px;color:#cdd0da;text-decoration:none" style-hover="color:#2ee6a0">For Recruiting</a>
-            <a href="segments.html#legal" style="font-size:14px;color:#cdd0da;text-decoration:none" style-hover="color:#2ee6a0">For Law & Accounting</a>
-            <a href="segments.html#property" style="font-size:14px;color:#cdd0da;text-decoration:none" style-hover="color:#2ee6a0">For Property Mgmt</a>
-            <a href="segments.html#insurance" style="font-size:14px;color:#cdd0da;text-decoration:none" style-hover="color:#2ee6a0">For Insurance</a>
-            <a href="#how" style="font-size:14px;color:#cdd0da;text-decoration:none" style-hover="color:#2ee6a0">How it works</a>
-            <a href="#pricing" style="font-size:14px;color:#cdd0da;text-decoration:none" style-hover="color:#2ee6a0">Pricing</a>
-          </div>
-          <div style="display:flex;flex-direction:column;gap:11px">
-            <span style="font-size:12px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;color:#8b8f9e;margin-bottom:3px">Talk to us</span>
-            <a href="https://calendly.com/goyalpriyanshu1996/30min" target="_blank" rel="noopener" style="font-size:14px;color:#cdd0da;text-decoration:none" style-hover="color:#2ee6a0">Book a call</a>
-            <a href="audit.html" style="font-size:14px;color:#cdd0da;text-decoration:none" style-hover="color:#2ee6a0">Free automation audit</a>
-            <a href="mailto:hello@a3lab.ca" style="font-size:14px;color:#cdd0da;text-decoration:none" style-hover="color:#2ee6a0">hello@a3lab.ca</a>
-          </div>
-        </div>
-      </div>
-      <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;padding-top:24px;border-top:1px solid #1f2230">
-        <span style="font-size:13px;color:#5a5e6e">Agentic Automation Architects Lab</span>
-        <span style="font-size:13px;color:#5a5e6e">a3lab.ca · © 2026</span>
-      </div>
-    </div>
-  </footer>
-
-</div>
-</x-dc>
-<script type="text/x-dc" data-dc-script="" data-props="{&quot;$preview&quot;:{&quot;width&quot;:&quot;100%&quot;,&quot;height&quot;:820},&quot;graphMotion&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;},&quot;autoTour&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;}}">
-class Component extends DCLogic {
-  graphRef = React.createRef();
-  rootRef = React.createRef();
-
-  workOptions = [
-    { id: 'recruiting', label: 'Recruiting' }, { id: 'legal', label: 'Law & Accounting' }, { id: 'property', label: 'Property Mgmt' }, { id: 'insurance', label: 'Insurance' }
-  ];
-
-  presets = {
-    recruiting: [
-      { label: 'Candidates', n: 24, samples: ['Resumes', 'Interview notes', 'Scorecards'] },
-      { label: 'Clients', n: 26, samples: ['Intake calls', 'Role specs', 'Feedback'] },
-      { label: 'Placements', n: 19, samples: ['Offers', 'Terms', 'Start dates'] },
-      { label: 'Pipeline', n: 20, samples: ['Stages', 'Submittals', 'Follow-ups'] },
-      { label: 'Email', n: 15, samples: ['Threads', 'Outreach', 'Replies'] },
-      { label: 'ATS', n: 12, samples: ['Records', 'Tags', 'History'] },
-      { label: 'Calls', n: 11, samples: ['Transcripts', 'Debriefs', 'Notes'] }
-    ],
-    legal: [
-      { label: 'Matters', n: 23, samples: ['Files', 'Deadlines', 'Status'] },
-      { label: 'Precedents', n: 21, samples: ['Past work', 'Templates', 'Opinions'] },
-      { label: 'Clients', n: 24, samples: ['Engagements', 'Notes', 'Billing'] },
-      { label: 'Documents', n: 16, samples: ['Contracts', 'Working papers', 'Filings'] },
-      { label: 'Email', n: 14, samples: ['Threads', 'Instructions', 'Approvals'] },
-      { label: 'Research', n: 12, samples: ['Memos', 'Citations', 'Findings'] },
-      { label: 'Calendar', n: 14, samples: ['Court dates', 'Filings due', 'Reviews'] }
-    ],
-    property: [
-      { label: 'Tenants', n: 24, samples: ['Requests', 'Leases', 'History'] },
-      { label: 'Owners', n: 20, samples: ['Reports', 'Statements', 'Approvals'] },
-      { label: 'Buildings', n: 18, samples: ['Units', 'Systems', 'Inspections'] },
-      { label: 'Vendors', n: 16, samples: ['Contracts', 'Quotes', 'Schedules'] },
-      { label: 'Maintenance', n: 12, samples: ['Tickets', 'Work orders', 'Follow-ups'] },
-      { label: 'Email', n: 15, samples: ['Inquiries', 'Notices', 'Replies'] },
-      { label: 'SOPs', n: 12, samples: ['Procedures', 'Policies', 'Checklists'] }
-    ],
-    insurance: [
-      { label: 'Policies', n: 21, samples: ['Coverage', 'Limits', 'Endorsements'] },
-      { label: 'Clients', n: 23, samples: ['Renewals', 'Claims history', 'Notes'] },
-      { label: 'Carriers', n: 18, samples: ['Products', 'Appetites', 'Contacts'] },
-      { label: 'Renewals', n: 15, samples: ['Dates', 'Quotes', 'Comparisons'] },
-      { label: 'Claims', n: 17, samples: ['Status', 'Documents', 'Outcomes'] },
-      { label: 'Email', n: 11, samples: ['Threads', 'Submissions', 'Confirmations'] },
-      { label: 'Knowledge', n: 12, samples: ['Wordings', 'Precedents', 'Guides'] }
-    ]
-  };
-
-  tools = ["Claude", "OpenAI", "Notion", "Slack", "Google Drive", "Gmail", "HubSpot", "Zapier", "n8n", "Stripe"];
-
-  state = { work: 'recruiting', roiPeople: 4, roiHrs: 10, roiRate: 45, roiPct: 60, fName: '', fEmail: '', fMsg: '' };
-
-  get domains() { return this.presets[this.state.work]; }
-
-  componentDidMount() {
-    this._reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    this._lastWork = this.state.work;
-    this.activeHub = 0;
-    this.startGraph();
-    this.syncSel();
-    this.setupReveal();
-    this._onResize = () => this.sizeGraph();
-    window.addEventListener('resize', this._onResize);
-  }
-
-  componentDidUpdate() {
-    if (this._lastWork !== this.state.work) {
-      this._lastWork = this.state.work;
-      this.buildNodes();
-      this.sizeGraph();
-    }
-    this.syncSel();
-  }
-
-  setupReveal() {
-    const root = this.rootRef.current; if (!root || this._reduce) return;
-    const els = root.querySelectorAll('[data-reveal]');
-    els.forEach(el => { el.style.opacity = '0'; el.style.transform = 'translateY(24px)'; el.style.transition = 'opacity .7s cubic-bezier(.16,1,.3,1), transform .7s cubic-bezier(.16,1,.3,1)'; });
-    this._obs = new IntersectionObserver((entries) => {
-      entries.forEach(e => { if (e.isIntersecting) { e.target.style.opacity = '1'; e.target.style.transform = 'translateY(0)'; this._obs.unobserve(e.target); } });
-    }, { threshold: 0.1, rootMargin: '0px 0px -8% 0px' });
-    els.forEach(el => this._obs.observe(el));
-  }
-
-  syncSel() {
-    const root = this.rootRef.current; if (!root) return;
-    root.querySelectorAll('[data-work]').forEach(b => {
-      const on = b.dataset.work === this.state.work;
-      b.style.color = on ? '#0a0b0f' : '#8b8f9e';
-      b.style.background = on ? '#2ee6a0' : 'transparent';
-    });
-  }
-
-  buildNodes() {
-    const nodes = [{ type: 'brain', label: 'Second brain', phase: 0, amp: 1.5, par: 0.3, r: 18, br: 1 }];
-    const edges = [];
-    this.hubs = [];
-    this.domains.forEach((d, di) => {
-      const baseAngle = (-90 + di / this.domains.length * 360) * Math.PI / 180;
-      const hubIdx = nodes.length; this.hubs.push(hubIdx);
-      nodes.push({ type: 'hub', label: d.label, count: d.n, di, baseAngle, phase: Math.random() * 6.28, amp: 2, par: 0.5, r: 7, br: 0.5 });
-      edges.push([0, hubIdx]);
-      const leafIdx = [];
-      for (let k = 0; k < d.n; k++) {
-        const ang = Math.random() * 6.28, rad = 0.35 + Math.pow(Math.random(), 0.6) * 0.95;
-        const li = nodes.length;
-        nodes.push({ type: 'leaf', di, hub: hubIdx, ox: Math.cos(ang) * rad, oy: Math.sin(ang) * rad, label: k < d.samples.length ? d.samples[k] : null, phase: Math.random() * 6.28, amp: Math.random() * 1.6 + 0.8, par: 0.7 + Math.random() * 0.6, r: Math.random() * 1.8 + 1.7, br: 0.45 });
-        edges.push([hubIdx, li]); leafIdx.push(li);
-      }
-      const intra = Math.floor(d.n * 0.45);
-      for (let t = 0; t < intra; t++) { const a = leafIdx[(Math.random() * leafIdx.length) | 0], b = leafIdx[(Math.random() * leafIdx.length) | 0]; if (a !== b) edges.push([a, b]); }
-      d._leaf = leafIdx;
-    });
-    for (let t = 0; t < 34; t++) {
-      const d1 = this.domains[(Math.random() * this.domains.length) | 0], d2 = this.domains[(Math.random() * this.domains.length) | 0];
-      if (d1 === d2) continue;
-      const a = d1._leaf[(Math.random() * d1._leaf.length) | 0], b = d2._leaf[(Math.random() * d2._leaf.length) | 0];
-      edges.push([a, b]);
-    }
-    this.gnodes = nodes; this.gedges = edges;
-    this.adj = nodes.map(() => new Set());
-    edges.forEach(([a, b]) => { this.adj[a].add(b); this.adj[b].add(a); });
-    this.activeHub = 0;
-  }
-
-  componentWillUnmount() {
-    cancelAnimationFrame(this.graf);
-    window.removeEventListener('resize', this._onResize);
-    if (this._obs) this._obs.disconnect();
-    const gc = this.graphRef.current;
-    if (gc && this._gmove) { gc.removeEventListener('mousemove', this._gmove); gc.removeEventListener('mouseleave', this._gleave); }
-  }
-
-  sizeGraph() {
-    const c = this.graphRef.current; if (!c || !c.parentElement) return;
-    const w = c.parentElement.clientWidth, h = c.parentElement.clientHeight;
-    const dpr = Math.min(window.devicePixelRatio || 1, 2);
-    c.width = w * dpr; c.height = h * dpr;
-    c.getContext('2d').setTransform(dpr, 0, 0, dpr, 0, 0);
-    this._gw = w; this._gh = h;
-    const min = Math.min(w, h);
-    this._cx = w < 900 ? w * 0.52 : w * 0.57; this._cy = h * 0.52;
-    this._Rhub = min * (w < 900 ? 0.32 : 0.34);
-    this._cl = min * (w < 900 ? 0.1 : 0.12);
-    if (this.bg) {
-      const pts = this.bg.map(b => ({ x: b.x * w, y: b.y * h }));
-      this.bgEdges = []; const TH = min * 0.15;
-      for (let i = 0; i < pts.length; i++) for (let j = i + 1; j < pts.length; j++) if (Math.hypot(pts[i].x - pts[j].x, pts[i].y - pts[j].y) < TH) this.bgEdges.push([i, j]);
-    }
-  }
-
-  startGraph() {
-    const c = this.graphRef.current; if (!c) return;
-    this.buildNodes();
-    this.stars = [];
-    for (let i = 0; i < 110; i++) this.stars.push({ x: Math.random(), y: Math.random(), r: Math.random() * 1.1 + 0.2, base: Math.random() * 0.4 + 0.12, tw: Math.random() * 0.4, ph: Math.random() * 6.28, par: Math.random() * 0.6 + 0.1 });
-    this.bg = [];
-    for (let i = 0; i < 60; i++) this.bg.push({ x: Math.random(), y: Math.random(), par: Math.random() * 0.9 + 0.2 });
-    this.gpulses = [];
-    this.sizeGraph();
-    const motion = this.props.graphMotion !== false && !this._reduce;
-    const tour = this.props.autoTour !== false;
-    const ctx = c.getContext('2d');
-    let tic = 0, tourT = 0, rot = 0;
-    const cc = (na, nb, bow) => { const mx = (na.x + nb.x) / 2, my = (na.y + nb.y) / 2; const dx = nb.x - na.x, dy = nb.y - na.y, len = Math.hypot(dx, dy) || 1; return { x: mx + (-dy / len) * len * bow, y: my + (dx / len) * len * bow }; };
-    const draw = () => {
-      if (!this._gw) { this.graf = requestAnimationFrame(draw); return; }
-      const w = this._gw, h = this._gh; ctx.clearRect(0, 0, w, h);
-      const onScreen = !this._paused;
-      if (motion && onScreen) { tic += 0.01; rot += 0.0011; }
-      if (tour && motion && onScreen && this.gHover == null) { tourT += 0.0105; if (tourT > 4.6) { tourT = 0; this.activeHub = (this.activeHub + 1) % this.hubs.length; } }
-      const breathe = 1 + Math.sin(tic * 0.6) * 0.018;
-      const cx = this._cx, cy = this._cy, Rh = this._Rhub * breathe, cl = this._cl * breathe, hov = this.gHover;
-      const tpx = this._pmx != null ? (this._pmx - 0.5) * 40 : 0, tpy = this._pmy != null ? (this._pmy - 0.5) * 28 : 0;
-      this._px = (this._px || 0) + (tpx - (this._px || 0)) * 0.05; this._py = (this._py || 0) + (tpy - (this._py || 0)) * 0.05;
-      const px = this._px, py = this._py;
-      const adj = this.adj;
-      const emOf = (i) => { if (hov != null) return i === hov || adj[hov].has(i); const n = this.gnodes[i]; return n.type === 'brain' || n.di === this.activeHub; };
-      this.gnodes.forEach((n, i) => {
-        if (n.type === 'brain') { n.x = cx; n.y = cy; }
-        else if (n.type === 'hub') { const a = n.baseAngle + rot; n.x = cx + Math.cos(a) * Rh + Math.cos(tic + n.phase) * n.amp; n.y = cy + Math.sin(a) * Rh + Math.sin(tic + n.phase) * n.amp; }
-        else { const hb = this.gnodes[n.hub]; n.x = hb.x + n.ox * cl + Math.cos(tic + n.phase) * n.amp; n.y = hb.y + n.oy * cl + Math.sin(tic * 0.9 + n.phase) * n.amp; }
-        n.dx = n.x + px * n.par; n.dy = n.y + py * n.par;
-        const tb = emOf(i) ? 1 : 0.42; n.br += (tb - n.br) * 0.07;
-      });
-      const neb = ctx.createRadialGradient(cx + px, cy + py, 0, cx + px, cy + py, Math.max(w, h) * 0.55);
-      neb.addColorStop(0, 'rgba(16,54,40,0.45)'); neb.addColorStop(0.5, 'rgba(11,34,26,0.15)'); neb.addColorStop(1, 'rgba(10,11,15,0)');
-      ctx.fillStyle = neb; ctx.fillRect(0, 0, w, h);
-      const bgp = this.bg.map(b => ({ x: b.x * w + px * b.par, y: b.y * h + py * b.par }));
-      if (this.bgEdges) { ctx.strokeStyle = 'rgba(90,140,170,0.045)'; ctx.lineWidth = 0.6; this.bgEdges.forEach(([i, j]) => { ctx.beginPath(); ctx.moveTo(bgp[i].x, bgp[i].y); ctx.lineTo(bgp[j].x, bgp[j].y); ctx.stroke(); }); }
-      bgp.forEach(p => { ctx.beginPath(); ctx.arc(p.x, p.y, 1, 0, 6.283); ctx.fillStyle = 'rgba(120,160,190,0.13)'; ctx.fill(); });
-      this.stars.forEach(s => { const a = s.base + Math.sin(tic * 2 + s.ph) * s.tw; ctx.beginPath(); ctx.arc(s.x * w + px * s.par, s.y * h + py * s.par, s.r, 0, 6.283); ctx.fillStyle = 'rgba(200,225,240,' + Math.max(0, a) + ')'; ctx.fill(); });
-      const nodes = this.gnodes;
-      this.gedges.forEach(([a, b], ei) => {
-        const na = nodes[a], nb = nodes[b];
-        const active = emOf(a) || emOf(b);
-        ctx.strokeStyle = active ? 'rgba(46,230,160,' + (0.12 + 0.28 * Math.max(na.br, nb.br)) + ')' : 'rgba(46,230,160,0.05)';
-        ctx.lineWidth = active ? 1 : 0.55;
-        if (na.type === 'brain' || nb.type === 'brain') { const cp = cc({ x: na.dx, y: na.dy }, { x: nb.dx, y: nb.dy }, ((ei % 2) ? 1 : -1) * 0.08); ctx.beginPath(); ctx.moveTo(na.dx, na.dy); ctx.quadraticCurveTo(cp.x, cp.y, nb.dx, nb.dy); ctx.stroke(); }
-        else { ctx.beginPath(); ctx.moveTo(na.dx, na.dy); ctx.lineTo(nb.dx, nb.dy); ctx.stroke(); }
-      });
-      if (motion && onScreen && Math.random() < 0.4) {
-        for (let q = 0; q < 7; q++) { const e = this.gedges[(Math.random() * this.gedges.length) | 0]; if (emOf(e[0]) || emOf(e[1])) { this.gpulses.push({ a: e[0], b: e[1], t: 0, dir: Math.random() < 0.5 }); break; } }
-      }
-      this.gpulses.forEach(p => {
-        p.t += 0.024; const na = nodes[p.dir ? p.a : p.b], nb = nodes[p.dir ? p.b : p.a];
-        const x = na.dx + (nb.dx - na.dx) * p.t, y = na.dy + (nb.dy - na.dy) * p.t;
-        ctx.beginPath(); ctx.arc(x, y, 1.8, 0, 6.283); ctx.fillStyle = 'rgba(46,230,160,' + ((1 - p.t) * 0.8) + ')'; ctx.fill();
-      });
-      this.gpulses = this.gpulses.filter(p => p.t < 1);
-      const bn = nodes[0]; const BR = Math.max(15, Math.min(26, Math.min(w, h) * 0.034)); bn.r = BR;
-      const bx = bn.dx, by = bn.dy;
-      const aura = ctx.createRadialGradient(bx, by, 0, bx, by, BR * 5);
-      aura.addColorStop(0, 'rgba(46,230,160,0.22)'); aura.addColorStop(0.5, 'rgba(46,230,160,0.07)'); aura.addColorStop(1, 'rgba(46,230,160,0)');
-      ctx.fillStyle = aura; ctx.beginPath(); ctx.arc(bx, by, BR * 5, 0, 6.283); ctx.fill();
-      ctx.save(); ctx.translate(bx, by);
-      ctx.rotate(rot * 3); ctx.beginPath(); ctx.arc(0, 0, BR * 1.7, -0.5, 2.2); ctx.strokeStyle = 'rgba(46,230,160,0.4)'; ctx.lineWidth = 1.4; ctx.stroke();
-      ctx.rotate(-rot * 7); ctx.beginPath(); ctx.arc(0, 0, BR * 2.3, 1.5, 4.6); ctx.strokeStyle = 'rgba(46,230,160,0.22)'; ctx.lineWidth = 1; ctx.stroke();
-      ctx.restore();
-      nodes.forEach((n, i) => {
-        if (i === 0) return;
-        const isH = hov === i, isHub = n.type === 'hub';
-        const a = isHub ? (0.5 + n.br * 0.5) : (0.25 + n.br * 0.65);
-        const rad = (n.r) * (isH ? 1.7 : 1);
-        ctx.beginPath(); ctx.arc(n.dx, n.dy, rad, 0, 6.283);
-        ctx.fillStyle = 'rgba(46,230,160,' + a + ')';
-        if (isHub || isH || n.br > 0.75) { ctx.shadowBlur = isH ? 16 : (isHub ? 12 : 6); ctx.shadowColor = 'rgba(46,230,160,0.6)'; }
-        ctx.fill(); ctx.shadowBlur = 0;
-        if (isHub) {
-          ctx.beginPath(); ctx.arc(n.dx, n.dy, rad * 1.9, 0, 6.283); ctx.strokeStyle = 'rgba(46,230,160,' + (0.15 + n.br * 0.2) + ')'; ctx.lineWidth = 1; ctx.stroke();
-          ctx.font = "700 13px 'Cabinet Grotesk', sans-serif"; ctx.textAlign = 'center'; ctx.textBaseline = 'bottom';
-          ctx.fillStyle = 'rgba(214,224,235,' + (0.6 + n.br * 0.4) + ')'; ctx.fillText(n.label, n.dx, n.dy - rad - 7);
-        } else if (isH && n.label) {
-          ctx.font = "500 12px Satoshi, sans-serif"; ctx.textAlign = 'center'; ctx.textBaseline = 'bottom';
-          ctx.fillStyle = 'rgba(228,230,236,1)'; ctx.fillText(n.label, n.dx, n.dy - rad - 6);
-        }
-      });
-      ctx.beginPath(); ctx.arc(bx, by, BR, 0, 6.283); ctx.fillStyle = 'rgba(46,230,160,0.95)'; ctx.shadowBlur = 30; ctx.shadowColor = 'rgba(46,230,160,0.85)'; ctx.fill(); ctx.shadowBlur = 0;
-      ctx.beginPath(); ctx.arc(bx - BR * 0.18, by - BR * 0.18, BR * 0.5, 0, 6.283); ctx.fillStyle = 'rgba(214,255,240,0.95)'; ctx.fill();
-      ctx.font = "700 15px 'Cabinet Grotesk', sans-serif"; ctx.textAlign = 'center'; ctx.textBaseline = 'top'; ctx.fillStyle = 'rgba(228,230,236,1)'; ctx.fillText('Second brain', bx, by + BR + 9);
-      this.graf = requestAnimationFrame(draw);
-    };
-    draw();
-    // pause the canvas when hero is scrolled away
-    if ('IntersectionObserver' in window) {
-      this._heroObs = new IntersectionObserver((es) => { this._paused = !es[0].isIntersecting; }, { threshold: 0.01 });
-      if (c.parentElement) this._heroObs.observe(c.parentElement);
-    }
-    this._gmove = (ev) => {
-      const r = c.getBoundingClientRect(), mx = ev.clientX - r.left, my = ev.clientY - r.top;
-      this._pmx = mx / (r.width || 1); this._pmy = my / (r.height || 1);
-      let best = null, bd = 1e9;
-      this.gnodes.forEach((n, i) => { const nx = n.dx != null ? n.dx : n.x, ny = n.dy != null ? n.dy : n.y; const d = Math.hypot(nx - mx, ny - my); if (d < (n.r || 4) + 12 && d < bd) { bd = d; best = i; } });
-      this.gHover = best; c.style.cursor = best != null ? 'pointer' : 'default';
-    };
-    this._gleave = () => { this.gHover = null; this._pmx = null; this._pmy = null; };
-    c.addEventListener('mousemove', this._gmove);
-    c.addEventListener('mouseleave', this._gleave);
-  }
-
-  renderVals() {
-    const atoms = this.domains.reduce((s, d) => s + d.n, 0);
-    const s = this.state;
-    const monthly = s.roiPeople * s.roiHrs * 4.33 * s.roiRate;
-    const recover = monthly * (s.roiPct / 100) * 0.8;
-    const freed = Math.round(s.roiPeople * s.roiHrs * 4.33 * (s.roiPct / 100) * 0.8);
-    const weekly = recover / 4.33;
-    let payback;
-    if (weekly < 35) payback = '6+ months';
-    else {
-      const wk = Math.ceil(4000 / weekly);
-      payback = wk <= 1 ? 'about a week' : (wk > 26 ? '6+ months' : 'about ' + wk + ' weeks');
-    }
-    const fmt = (n) => '$' + Math.round(n).toLocaleString('en-CA');
-    return {
-      rootRef: this.rootRef, graphRef: this.graphRef,
-      domains: this.domains.map(d => ({ label: d.label, count: d.n })),
-      teams: this.domains.length, atoms, tools: this.tools, workOptions: this.workOptions,
-      onWork: (ev) => this.setState({ work: ev.currentTarget.dataset.work }),
-      roiPeople: s.roiPeople, roiHrs: s.roiHrs, roiRate: s.roiRate, roiPct: s.roiPct,
-      roiHrsDisp: s.roiHrs + ' hrs', roiRateDisp: '$' + s.roiRate + '/hr', roiPctDisp: s.roiPct + '%',
-      roiMonthly: fmt(monthly), roiRecover: fmt(recover), roiFreed: freed.toLocaleString('en-CA'), roiPayback: payback,
-      onRoi: (ev) => { const k = ev.currentTarget.dataset.k, v = +ev.currentTarget.value; this.setState({ [k]: v }); },
-      fName: s.fName, fEmail: s.fEmail, fCompany: s.fCompany, fMsg: s.fMsg,
-      onField: (ev) => { const k = ev.currentTarget.dataset.k, v = ev.currentTarget.value; this.setState({ [k]: v }); }
-    };
-  }
-}
-</script>
-
-
-<script src="assets/scroll.js" defer></script>
-</body></html>
+    <div class="legal mono"><span>Agentic Automation Architects Lab</span><span>a3lab.ca · © 2026</span></div>
+    <span class="huge" aria-hidden="true">A3&nbsp;LAB</span>
+  </div>
+</footer>
+</body>
+</html>

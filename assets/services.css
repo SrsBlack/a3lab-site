@@ -1,0 +1,48 @@
+/* Services page additions on top of site.css */
+.phero{padding-block:clamp(3rem,6vw,6rem) clamp(3rem,5vw,5rem)}
+.phero .mono{margin-bottom:1.5rem}
+.phero h1{font-size:clamp(2.25rem,4.4vw,5rem);max-width:18ch}
+.phero .lead{margin-top:2rem;max-width:40ch}
+.phero .rows{margin-top:clamp(2.5rem,5vw,4rem)}
+
+.svc{scroll-margin-top:5rem}
+.svc .sec-head .lead{max-width:44ch;color:var(--ink-2)}
+.svc .sec-head .actions{margin-top:1.75rem}
+.live{color:var(--ink-2)}
+.live strong{color:var(--ink);font-weight:700}
+
+.sh{margin-bottom:1.5rem}
+.sh h3{margin-top:.5rem}
+.svc .steps{margin-bottom:clamp(2.5rem,4vw,4rem)}
+.svc .steps li{padding-top:0}
+
+.rsteps{border-top:1px solid var(--ink)}
+.rsteps li{display:grid;grid-template-columns:3.5rem minmax(0,1fr);gap:1rem;align-items:baseline;padding:1.1rem 0;border-bottom:1px solid var(--rule)}
+.rsteps .mono{color:var(--signal-ink)}
+.rsteps p{color:var(--ink);max-width:none}
+.svc .sh+.rsteps{margin-bottom:0}
+.svc .sh~.sheet,.svc .sheet~.sh{margin-top:clamp(2.5rem,4vw,4rem)}
+
+.quad{grid-template-columns:repeat(2,minmax(0,1fr));margin-bottom:clamp(2.5rem,4vw,4rem)}
+.quad p{color:var(--ink)}
+@media (max-width:700px){.quad{grid-template-columns:1fr}}
+
+.sheet{border-top:1px solid var(--ink)}
+.sheet>div{display:grid;grid-template-columns:8rem minmax(0,1fr);gap:1rem;padding:1.1rem 0;border-bottom:1px solid var(--rule)}
+.sheet dt{color:var(--ink-2);padding-top:.15rem}
+.sheet dd{max-width:none}
+.sheet.rec{border-top:4px solid var(--signal);align-self:start}
+.dv{display:block;font:800 1.75rem/1.1 var(--display);letter-spacing:-.02em}
+.dn{display:block;margin-top:.4rem;color:var(--ink-2)}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tags li{padding:.35rem .7rem;border:1px solid var(--ink);font:400 .8125rem/1.3 var(--mono);letter-spacing:.04em}
+.sheet.inv{border-top-color:var(--on-ink)}
+.sheet.inv>div{border-bottom-color:oklch(0.95 0.008 85 / 0.25)}
+.sheet.inv dt,.sheet.inv .dn{color:var(--on-ink);opacity:.8}
+.sheet.inv .tags li{border-color:var(--on-ink)}
+.box .sheet.inv{margin-top:0}
+.box .sheet.inv dt{margin-bottom:0;display:block}
+@media (max-width:600px){.sheet>div{grid-template-columns:1fr;gap:.35rem}}
+
+.band .wrap>div:last-child{padding-top:.5rem}
+@media (max-width:1000px){.band .wrap>div:last-child{padding-top:0}}
